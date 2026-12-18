@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jonrosea.github.io/timingspec-studio/sitemap.xml
