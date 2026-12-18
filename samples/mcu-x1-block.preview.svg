@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1175" viewBox="0 0 1300 1175" font-family="Liberation Sans, Noto Sans, sans-serif">
+<defs><marker id="blk-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0.5 L9,5 L0,9.5 Z" fill="#000"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect data-layer="domain" data-id="dom-analog" data-hit="domain" x="205" y="120" width="420" height="250" fill="#f1f1f1" stroke="#777777" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="215" y="140" font-size="12" text-anchor="start" font-weight="700" font-style="italic">Analog domain</text>
+<text x="615" y="140" font-size="12" text-anchor="end">3.3 V</text>
+<rect data-layer="domain" data-id="dom-clk" data-hit="domain" x="205" y="600" width="870" height="125" fill="#f6f6f6" stroke="#777777" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="215" y="620" font-size="12" text-anchor="start" font-weight="700" font-style="italic">Clock, reset and power domain</text>
+<text x="1065" y="620" font-size="12" text-anchor="end">1.8 V · 400 MHz</text>
+<rect data-layer="frame" data-hit="frame" x="180" y="80" width="920" height="660" fill="none" stroke="#000" stroke-width="2"/>
+<text x="1086" y="106" font-size="16" text-anchor="end" font-weight="700">MCU-X1</text>
+<g data-layer="symbol" data-kind="mux" data-id="mux" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 240 180 L 340 194 L 340 246 L 240 260 Z"/></g><g data-hit="block" data-id="mux"><rect x="270.92" y="211" width="38.16" height="19" fill="transparent"/><text x="290" y="224" font-size="13" text-anchor="middle">MUX</text></g>
+<g data-layer="symbol" data-kind="amp" data-id="pga" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 385 180 L 385 260 L 455 220 Z"/></g><g data-hit="block" data-id="pga"><rect x="401" y="212" width="33.2" height="18" fill="transparent"/><text x="403" y="224" font-size="12" text-anchor="start">PGA</text></g>
+<g data-layer="symbol" data-kind="adc" data-id="adc" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 500 185 L 570 185 L 570 255 L 500 255 Z"/><path d="M 500 255 L 570 185" fill="none" stroke-width="0.8"/></g><g data-hit="block" data-id="adc"><rect x="503.82" y="165" width="62.36" height="18" fill="transparent"/><text x="535" y="177" font-size="12" text-anchor="middle">SAR ADC</text><text x="512" y="207" font-size="12" text-anchor="start">A</text><text x="548" y="245" font-size="12" text-anchor="start">D</text></g>
+<g data-layer="symbol" data-kind="rect" data-id="cpu" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 680 180 L 830 180 L 830 260 L 680 260 Z"/></g><g data-hit="block" data-id="cpu"><rect x="698.44" y="205" width="113.12" height="32" fill="transparent"/><text x="755" y="218" font-size="13" text-anchor="middle">CPU</text><text x="755" y="234" font-size="12" text-anchor="middle">(32-bit MCU Core)</text></g>
+<g data-layer="symbol" data-kind="rect" data-id="dma" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 680 300 L 830 300 L 830 350 L 680 350 Z"/></g><g data-hit="block" data-id="dma"><rect x="735.92" y="316" width="38.16" height="19" fill="transparent"/><text x="755" y="329" font-size="13" text-anchor="middle">DMA</text></g>
+<g data-layer="symbol" data-kind="memory" data-id="flash" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 880 180 L 1000 180 L 1000 240 L 880 240 Z"/><path d="M 884 199.2 L 996 199.2" fill="none" stroke-width="1.2"/><path d="M 884 210 L 996 210" fill="none" stroke-width="1.2"/><path d="M 884 220.8 L 996 220.8" fill="none" stroke-width="1.2"/></g><g data-hit="block" data-id="flash"><rect x="916.68" y="195" width="46.64" height="32" fill="transparent"/><text x="940" y="208" font-size="13" text-anchor="middle">Flash</text><text x="940" y="224" font-size="12" text-anchor="middle">512 KB</text></g>
+<g data-layer="symbol" data-kind="memory" data-id="sram" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 880 270 L 1000 270 L 1000 330 L 880 330 Z"/><path d="M 884 289.2 L 996 289.2" fill="none" stroke-width="1.2"/><path d="M 884 300 L 996 300" fill="none" stroke-width="1.2"/><path d="M 884 310.8 L 996 310.8" fill="none" stroke-width="1.2"/></g><g data-hit="block" data-id="sram"><rect x="916.37" y="285" width="47.26" height="32" fill="transparent"/><text x="940" y="298" font-size="13" text-anchor="middle">SRAM</text><text x="940" y="314" font-size="12" text-anchor="middle">128 KB</text></g>
+<g data-layer="symbol" data-kind="busbar" data-id="matrix" data-hit="block" stroke="#000" stroke-width="1.2" fill="#e6e6e6"><path d="M 612 400 L 1060 400 L 1060 434 L 612 434 Z"/></g><g data-hit="block" data-id="matrix"><rect x="761.09" y="408" width="149.83" height="19" fill="transparent"/><text x="836" y="421" font-size="13" text-anchor="middle" font-weight="700">AHB / APB Bus Matrix</text></g>
+<g data-layer="symbol" data-kind="rect" data-id="timers" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 650 480 L 750 480 L 750 540 L 650 540 Z"/></g><g data-hit="block" data-id="timers"><rect x="674.1" y="495" width="51.81" height="32" fill="transparent"/><text x="700" y="508" font-size="13" text-anchor="middle">Timers</text><text x="700" y="524" font-size="12" text-anchor="middle">x4</text></g>
+<g data-layer="symbol" data-kind="rect" data-id="uart" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 770 480 L 870 480 L 870 540 L 770 540 Z"/></g><g data-hit="block" data-id="uart"><rect x="782.33" y="495" width="75.34" height="32" fill="transparent"/><text x="820" y="508" font-size="13" text-anchor="middle">UART, SPI</text><text x="820" y="524" font-size="12" text-anchor="middle">I2C</text></g>
+<g data-layer="symbol" data-kind="rect" data-id="gpio" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 890 480 L 970 480 L 970 540 L 890 540 Z"/></g><g data-hit="block" data-id="gpio"><rect x="909.95" y="501" width="40.11" height="19" fill="transparent"/><text x="930" y="514" font-size="13" text-anchor="middle">GPIO</text></g>
+<g data-layer="symbol" data-kind="rect" data-id="debug" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 990 480 L 1060 480 L 1060 540 L 990 540 Z"/></g><g data-hit="block" data-id="debug"><rect x="1002.15" y="495" width="45.7" height="32" fill="transparent"/><text x="1025" y="508" font-size="13" text-anchor="middle">Debug</text><text x="1025" y="524" font-size="12" text-anchor="middle">SWD</text></g>
+<g data-layer="symbol" data-kind="oscillator" data-id="osc" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><circle cx="280" cy="665" r="26" fill="#ffffff"/><path d="M 265.7 665 Q 272.72 652 280 665 Q 287.28 678 294.3 665" fill="none" stroke-width="1.2"/></g><g data-hit="block" data-id="osc"><rect x="249.12" y="695" width="61.76" height="18" fill="transparent"/><text x="280" y="707" font-size="12" text-anchor="middle">Oscillator</text></g>
+<g data-layer="symbol" data-kind="pll" data-id="pll" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 350 640 L 450 640 L 450 690 L 350 690 Z"/></g><g data-hit="block" data-id="pll"><rect x="382.35" y="656" width="35.3" height="19" fill="transparent"/><text x="400" y="669" font-size="13" text-anchor="middle">PLL</text></g>
+<g data-layer="symbol" data-kind="rect" data-id="clkctl" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 490 640 L 600 640 L 600 690 L 490 690 Z"/></g><g data-hit="block" data-id="clkctl"><rect x="520.78" y="650" width="48.44" height="32" fill="transparent"/><text x="545" y="663" font-size="13" text-anchor="middle">Clock</text><text x="545" y="679" font-size="12" text-anchor="middle">Control</text></g>
+<g data-layer="symbol" data-kind="rect" data-id="rstctl" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 640 640 L 750 640 L 750 690 L 640 690 Z"/></g><g data-hit="block" data-id="rstctl"><rect x="670.78" y="650" width="48.44" height="32" fill="transparent"/><text x="695" y="663" font-size="13" text-anchor="middle">Reset</text><text x="695" y="679" font-size="12" text-anchor="middle">Control</text></g>
+<g data-layer="symbol" data-kind="ldo" data-id="ldo" data-hit="block" stroke="#000" stroke-width="1.2" fill="#ffffff"><path d="M 800 640 L 930 640 L 930 690 L 800 690 Z"/></g><g data-hit="block" data-id="ldo"><rect x="819.4" y="650" width="91.2" height="32" fill="transparent"/><text x="865" y="663" font-size="13" text-anchor="middle">Power / LDO</text><text x="865" y="679" font-size="12" text-anchor="middle">POR, BOR</text></g>
+<g data-layer="symbol" data-kind="junction" data-id="jref" data-hit="block" stroke="#000" stroke-width="1.2" fill="#000"></g>
+<g data-layer="symbol" data-kind="junction" data-id="jmem" data-hit="block" stroke="#000" stroke-width="1.2" fill="#000"></g>
+<polyline data-layer="wire" points="180,195 240,195" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="180,212 240,212" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="180,229 240,229" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="180,246 240,246" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="180,330 535,330" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="180,655 256,655" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="180,678 225,678 225,672 254.96,672" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="340,220 385,220" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="455,220 500,220" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="535,255 535,330" fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="miter"/>
+<line x1="529" y1="307" x2="541" y2="293" stroke="#000" stroke-width="1.3"/>
+<text x="549" y="294" font-size="11" text-anchor="start">12</text>
+<polyline data-layer="wire" points="535,330 612,330 612,417" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="755,260 755,300" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)" marker-start="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="755,350 755,400" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)" marker-start="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="880,210 850,210 850,300" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="880,300 850,300" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="850,300 850,400" fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#blk-arrow)" marker-start="url(#blk-arrow)"/>
+<line x1="844" y1="369" x2="856" y2="355" stroke="#000" stroke-width="1.3"/>
+<text x="864" y="356" font-size="11" text-anchor="start">32</text>
+<polyline data-layer="wire" points="700,434 700,480" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)" marker-start="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="820,434 820,480" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)" marker-start="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="930,434 930,480" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)" marker-start="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="1020,434 1020,480" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)" marker-start="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="306,665 350,665" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="450,665 490,665" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="600,665 640,665" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="545,640 545,450 90,450 90,96 660,96 660,210 680,210" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<text x="360" y="84" font-size="11" text-anchor="middle">CLK</text>
+<text x="118" y="520" font-size="11" text-anchor="middle">CLK</text>
+<polyline data-layer="wire" points="660,640 660,620 1180,620 1180,150 865,150 865,200 830,200" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<text x="1000" y="138" font-size="11" text-anchor="middle">RST</text>
+<text x="1148" y="400" font-size="11" text-anchor="middle">RST</text>
+<polyline data-layer="wire" points="1060,500 1100,500" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="1060,526 1100,526" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="930,540 930,560 1100,560" fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#blk-arrow)" marker-start="url(#blk-arrow)"/>
+<line x1="1004" y1="567" x2="1016" y2="553" stroke="#000" stroke-width="1.3"/>
+<text x="1024" y="554" font-size="11" text-anchor="start">16</text>
+<polyline data-layer="wire" points="820,540 820,584 1100,584" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter" marker-end="url(#blk-arrow)"/>
+<polyline data-layer="wire" points="845,690 845,740" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="890,690 890,740" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<polyline data-layer="wire" points="695,690 695,740" fill="none" stroke="#000" stroke-width="1" stroke-linejoin="miter"/>
+<rect data-hit="pin" data-id="p-ain0" x="164" y="189" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="158" y="199" font-size="12" text-anchor="end">AIN0</text>
+<text x="172" y="185" font-size="9" text-anchor="middle">1</text>
+<rect data-hit="pin" data-id="p-ain1" x="164" y="206" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="158" y="216" font-size="12" text-anchor="end">AIN1</text>
+<text x="172" y="202" font-size="9" text-anchor="middle">2</text>
+<rect data-hit="pin" data-id="p-ain2" x="164" y="223" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="158" y="233" font-size="12" text-anchor="end">AIN2</text>
+<text x="172" y="219" font-size="9" text-anchor="middle">3</text>
+<rect data-hit="pin" data-id="p-ain3" x="164" y="240" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="158" y="250" font-size="12" text-anchor="end">AIN3</text>
+<text x="172" y="236" font-size="9" text-anchor="middle">4</text>
+<rect data-hit="pin" data-id="p-vref" x="164" y="324" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="158" y="334" font-size="12" text-anchor="end">VREF</text>
+<text x="172" y="320" font-size="9" text-anchor="middle">5</text>
+<rect data-hit="pin" data-id="p-xi" x="164" y="649" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="158" y="659" font-size="12" text-anchor="end">XTAL_IN</text>
+<text x="172" y="645" font-size="9" text-anchor="middle">6</text>
+<rect data-hit="pin" data-id="p-xo" x="164" y="672" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="158" y="682" font-size="12" text-anchor="end">XTAL_OUT</text>
+<text x="172" y="668" font-size="9" text-anchor="middle">7</text>
+<rect data-hit="pin" data-id="p-pa" x="1100" y="554" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="1122" y="564" font-size="12" text-anchor="start">PA[15:0]</text>
+<text x="1130" y="552" font-size="9" text-anchor="start">8</text>
+<rect data-hit="pin" data-id="p-tx" x="1100" y="578" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="1122" y="588" font-size="12" text-anchor="start">UART_TX</text>
+<text x="1130" y="576" font-size="9" text-anchor="start">9</text>
+<rect data-hit="pin" data-id="p-swdio" x="1100" y="494" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="1122" y="504" font-size="12" text-anchor="start">SWDIO</text>
+<text x="1130" y="492" font-size="9" text-anchor="start">10</text>
+<rect data-hit="pin" data-id="p-swclk" x="1100" y="520" width="16" height="12" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="1122" y="530" font-size="12" text-anchor="start">SWCLK</text>
+<text x="1130" y="518" font-size="9" text-anchor="start">11</text>
+<rect data-hit="pin" data-id="p-vdd" x="839" y="740" width="12" height="16" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="845" y="772" font-size="12" text-anchor="middle">VDD</text>
+<text x="857" y="752" font-size="9" text-anchor="start">20</text>
+<rect data-hit="pin" data-id="p-vss" x="884" y="740" width="12" height="16" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="890" y="772" font-size="12" text-anchor="middle">VSS</text>
+<text x="902" y="752" font-size="9" text-anchor="start">21</text>
+<rect data-hit="pin" data-id="p-nrst" x="689" y="740" width="12" height="16" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<text x="695" y="772" font-size="12" text-anchor="middle"><tspan text-decoration="overline">NRST</tspan></text>
+<text x="707" y="752" font-size="9" text-anchor="start">22</text>
+<rect data-layer="legend" x="180" y="775" width="920" height="62" fill="#ffffff" stroke="#000" stroke-width="0.8"/>
+<text x="194" y="793" font-size="12" text-anchor="start" font-weight="700">Legend</text>
+<rect x="194" y="803" width="26" height="16" fill="#f1f1f1" stroke="#777777" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="226" y="816" font-size="12" text-anchor="start">Analog domain</text>
+<rect x="330.92" y="803" width="26" height="16" fill="#f6f6f6" stroke="#777777" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="362.92" y="816" font-size="12" text-anchor="start">Clock, reset and power domain</text>
+<line x1="578.24" y1="817" x2="566.24" y2="803" stroke="#000" stroke-width="1.3"/>
+<text x="592.24" y="816" font-size="12" text-anchor="start">Bus width (bits)</text>
+<line x1="705.68" y1="811" x2="733.68" y2="811" stroke="#000" stroke-width="1" marker-end="url(#blk-arrow)"/>
+<text x="737.68" y="816" font-size="12" text-anchor="start">Signal direction</text>
+<rect x="847.16" y="805" width="16" height="12" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="879.16" y="816" font-size="12" text-anchor="start">Package pin</text>
+<text data-caption="1" x="650" y="865" font-size="14" text-anchor="middle" font-weight="700">Figure 2. MCU-X1 System Block Diagram</text>
+<rect data-pinout="1" x="174" y="887" width="920" height="278" fill="#ffffff" stroke="#000" stroke-width="0.8"/>
+<text x="180" y="903" font-size="12" text-anchor="start" font-weight="700">Pin</text>
+<text x="244" y="903" font-size="12" text-anchor="start" font-weight="700">Name</text>
+<text x="380" y="903" font-size="12" text-anchor="start" font-weight="700">Dir</text>
+<text x="460" y="903" font-size="12" text-anchor="start" font-weight="700">Description</text>
+<text x="180" y="921" font-size="12" text-anchor="start">1</text>
+<text x="244" y="921" font-size="12" text-anchor="start">AIN0</text>
+<text x="380" y="921" font-size="12" text-anchor="start">IN</text>
+<text x="460" y="921" font-size="12" text-anchor="start">Analog input 0</text>
+<text x="180" y="939" font-size="12" text-anchor="start">2</text>
+<text x="244" y="939" font-size="12" text-anchor="start">AIN1</text>
+<text x="380" y="939" font-size="12" text-anchor="start">IN</text>
+<text x="460" y="939" font-size="12" text-anchor="start">Analog input 1</text>
+<text x="180" y="957" font-size="12" text-anchor="start">3</text>
+<text x="244" y="957" font-size="12" text-anchor="start">AIN2</text>
+<text x="380" y="957" font-size="12" text-anchor="start">IN</text>
+<text x="460" y="957" font-size="12" text-anchor="start">Analog input 2</text>
+<text x="180" y="975" font-size="12" text-anchor="start">4</text>
+<text x="244" y="975" font-size="12" text-anchor="start">AIN3</text>
+<text x="380" y="975" font-size="12" text-anchor="start">IN</text>
+<text x="460" y="975" font-size="12" text-anchor="start">Analog input 3</text>
+<text x="180" y="993" font-size="12" text-anchor="start">5</text>
+<text x="244" y="993" font-size="12" text-anchor="start">VREF</text>
+<text x="380" y="993" font-size="12" text-anchor="start">IN</text>
+<text x="460" y="993" font-size="12" text-anchor="start">ADC reference</text>
+<text x="180" y="1011" font-size="12" text-anchor="start">6</text>
+<text x="244" y="1011" font-size="12" text-anchor="start">XTAL_IN</text>
+<text x="380" y="1011" font-size="12" text-anchor="start">IN</text>
+<text x="460" y="1011" font-size="12" text-anchor="start">Crystal input</text>
+<text x="180" y="1029" font-size="12" text-anchor="start">7</text>
+<text x="244" y="1029" font-size="12" text-anchor="start">XTAL_OUT</text>
+<text x="380" y="1029" font-size="12" text-anchor="start">OUT</text>
+<text x="460" y="1029" font-size="12" text-anchor="start">Crystal output</text>
+<text x="180" y="1047" font-size="12" text-anchor="start">8</text>
+<text x="244" y="1047" font-size="12" text-anchor="start">PA[15:0]</text>
+<text x="380" y="1047" font-size="12" text-anchor="start">INOUT</text>
+<text x="460" y="1047" font-size="12" text-anchor="start">GPIO port A</text>
+<text x="180" y="1065" font-size="12" text-anchor="start">9</text>
+<text x="244" y="1065" font-size="12" text-anchor="start">UART_TX</text>
+<text x="380" y="1065" font-size="12" text-anchor="start">OUT</text>
+<text x="460" y="1065" font-size="12" text-anchor="start">UART transmit</text>
+<text x="180" y="1083" font-size="12" text-anchor="start">10</text>
+<text x="244" y="1083" font-size="12" text-anchor="start">SWDIO</text>
+<text x="380" y="1083" font-size="12" text-anchor="start">INOUT</text>
+<text x="460" y="1083" font-size="12" text-anchor="start">Serial wire data</text>
+<text x="180" y="1101" font-size="12" text-anchor="start">11</text>
+<text x="244" y="1101" font-size="12" text-anchor="start">SWCLK</text>
+<text x="380" y="1101" font-size="12" text-anchor="start">IN</text>
+<text x="460" y="1101" font-size="12" text-anchor="start">Serial wire clock</text>
+<text x="180" y="1119" font-size="12" text-anchor="start">20</text>
+<text x="244" y="1119" font-size="12" text-anchor="start">VDD</text>
+<text x="380" y="1119" font-size="12" text-anchor="start">PWR</text>
+<text x="460" y="1119" font-size="12" text-anchor="start">Positive supply</text>
+<text x="180" y="1137" font-size="12" text-anchor="start">21</text>
+<text x="244" y="1137" font-size="12" text-anchor="start">VSS</text>
+<text x="380" y="1137" font-size="12" text-anchor="start">PWR</text>
+<text x="460" y="1137" font-size="12" text-anchor="start">Ground</text>
+<text x="180" y="1155" font-size="12" text-anchor="start">22</text>
+<text x="244" y="1155" font-size="12" text-anchor="start"><tspan text-decoration="overline">NRST</tspan></text>
+<text x="380" y="1155" font-size="12" text-anchor="start">IN</text>
+<text x="460" y="1155" font-size="12" text-anchor="start">Active-low reset</text>
+</svg>

@@ -1,0 +1,1351 @@
+{
+  "schema_version": "1.0",
+  "id": "mcu-x1",
+  "title": "MCU-X1",
+  "time_base_fs": 1000,
+  "active_diagram": "fig-mcu",
+  "diagrams": [
+    {
+      "id": "fig-mcu",
+      "name": "MCU-X1 block",
+      "kind": "block",
+      "caption": "Figure 2. MCU-X1 System Block Diagram",
+      "size": {
+        "width": 1300,
+        "height": 880,
+        "unit": "px"
+      },
+      "display_unit": "ns",
+      "style_preset": "mcu-grayscale",
+      "px_per_cycle": 80,
+      "row_order": [],
+      "groups": [],
+      "clocks": [],
+      "signals": [],
+      "rulers": [],
+      "breaks": [],
+      "annotations": [],
+      "notes": [],
+      "legend": {
+        "visible": true,
+        "hidden_entries": []
+      },
+      "parameters": [],
+      "block": {
+        "grid": 10,
+        "frame": {
+          "x": 180,
+          "y": 80,
+          "w": 920,
+          "h": 660,
+          "name": "MCU-X1",
+          "pins": [
+            {
+              "id": "p-ain0",
+              "name": "AIN0",
+              "number": "1",
+              "side": "left",
+              "t": 0.17424242424242425,
+              "direction": "in",
+              "description": "Analog input 0"
+            },
+            {
+              "id": "p-ain1",
+              "name": "AIN1",
+              "number": "2",
+              "side": "left",
+              "t": 0.2,
+              "direction": "in",
+              "description": "Analog input 1"
+            },
+            {
+              "id": "p-ain2",
+              "name": "AIN2",
+              "number": "3",
+              "side": "left",
+              "t": 0.22575757575757577,
+              "direction": "in",
+              "description": "Analog input 2"
+            },
+            {
+              "id": "p-ain3",
+              "name": "AIN3",
+              "number": "4",
+              "side": "left",
+              "t": 0.2515151515151515,
+              "direction": "in",
+              "description": "Analog input 3"
+            },
+            {
+              "id": "p-vref",
+              "name": "VREF",
+              "number": "5",
+              "side": "left",
+              "t": 0.3787878787878788,
+              "direction": "in",
+              "description": "ADC reference"
+            },
+            {
+              "id": "p-xi",
+              "name": "XTAL_IN",
+              "number": "6",
+              "side": "left",
+              "t": 0.8712121212121212,
+              "direction": "in",
+              "description": "Crystal input"
+            },
+            {
+              "id": "p-xo",
+              "name": "XTAL_OUT",
+              "number": "7",
+              "side": "left",
+              "t": 0.906060606060606,
+              "direction": "out",
+              "description": "Crystal output"
+            },
+            {
+              "id": "p-pa",
+              "name": "PA[15:0]",
+              "number": "8",
+              "side": "right",
+              "t": 0.7272727272727273,
+              "width": 16,
+              "role": "bus",
+              "direction": "inout",
+              "description": "GPIO port A",
+              "name_id": "nm-pa"
+            },
+            {
+              "id": "p-tx",
+              "name": "UART_TX",
+              "number": "9",
+              "side": "right",
+              "t": 0.7636363636363637,
+              "direction": "out",
+              "description": "UART transmit",
+              "name_id": "nm-tx"
+            },
+            {
+              "id": "p-swdio",
+              "name": "SWDIO",
+              "number": "10",
+              "side": "right",
+              "t": 0.6363636363636364,
+              "direction": "inout",
+              "description": "Serial wire data",
+              "name_id": "nm-swdio"
+            },
+            {
+              "id": "p-swclk",
+              "name": "SWCLK",
+              "number": "11",
+              "side": "right",
+              "t": 0.6757575757575758,
+              "direction": "in",
+              "description": "Serial wire clock",
+              "name_id": "nm-swclk"
+            },
+            {
+              "id": "p-vdd",
+              "name": "VDD",
+              "number": "20",
+              "side": "bottom",
+              "t": 0.7228260869565217,
+              "role": "power",
+              "direction": "pwr",
+              "description": "Positive supply"
+            },
+            {
+              "id": "p-vss",
+              "name": "VSS",
+              "number": "21",
+              "side": "bottom",
+              "t": 0.7717391304347826,
+              "role": "ground",
+              "direction": "pwr",
+              "description": "Ground"
+            },
+            {
+              "id": "p-nrst",
+              "name": "NRST",
+              "number": "22",
+              "side": "bottom",
+              "t": 0.5597826086956522,
+              "activeLow": true,
+              "direction": "in",
+              "description": "Active-low reset"
+            }
+          ]
+        },
+        "domains": [
+          {
+            "id": "dom-analog",
+            "name": "Analog domain",
+            "x": 205,
+            "y": 120,
+            "w": 420,
+            "h": 250,
+            "fill": "#f1f1f1",
+            "voltage": "3.3 V",
+            "members": [
+              "mux",
+              "pga",
+              "adc"
+            ]
+          },
+          {
+            "id": "dom-clk",
+            "name": "Clock, reset and power domain",
+            "x": 205,
+            "y": 600,
+            "w": 870,
+            "h": 125,
+            "fill": "#f6f6f6",
+            "voltage": "1.8 V",
+            "frequency": "400 MHz",
+            "members": [
+              "osc",
+              "pll",
+              "clkctl",
+              "rstctl",
+              "ldo"
+            ]
+          }
+        ],
+        "nodes": [
+          {
+            "id": "mux",
+            "symbol": "mux",
+            "x": 240,
+            "y": 180,
+            "w": 100,
+            "h": 80,
+            "label": "MUX",
+            "ports": [
+              {
+                "id": "i0",
+                "name": "0",
+                "side": "left",
+                "t": 0.1875,
+                "dir": "in"
+              },
+              {
+                "id": "i1",
+                "name": "1",
+                "side": "left",
+                "t": 0.4,
+                "dir": "in"
+              },
+              {
+                "id": "i2",
+                "name": "2",
+                "side": "left",
+                "t": 0.6125,
+                "dir": "in"
+              },
+              {
+                "id": "i3",
+                "name": "3",
+                "side": "left",
+                "t": 0.825,
+                "dir": "in"
+              },
+              {
+                "id": "y",
+                "name": "Y",
+                "side": "right",
+                "t": 0.5,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "pga",
+            "symbol": "amp",
+            "x": 385,
+            "y": 180,
+            "w": 70,
+            "h": 80,
+            "label": "PGA",
+            "ports": [
+              {
+                "id": "in",
+                "name": "in",
+                "side": "left",
+                "t": 0.5,
+                "dir": "in"
+              },
+              {
+                "id": "out",
+                "name": "out",
+                "side": "right",
+                "t": 0.5,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "adc",
+            "symbol": "adc",
+            "x": 500,
+            "y": 185,
+            "w": 70,
+            "h": 70,
+            "label": "SAR ADC",
+            "labelPlace": "above",
+            "ports": [
+              {
+                "id": "a",
+                "name": "A",
+                "side": "left",
+                "t": 0.5,
+                "dir": "in"
+              },
+              {
+                "id": "d",
+                "name": "D",
+                "side": "bottom",
+                "t": 0.5,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "cpu",
+            "symbol": "rect",
+            "x": 680,
+            "y": 180,
+            "w": 150,
+            "h": 80,
+            "label": "CPU",
+            "sublabel": "(32-bit MCU Core)",
+            "ports": [
+              {
+                "id": "clk",
+                "name": "CLK",
+                "side": "left",
+                "t": 0.375,
+                "dir": "in"
+              },
+              {
+                "id": "rst",
+                "name": "RST",
+                "side": "right",
+                "t": 0.25,
+                "dir": "in"
+              },
+              {
+                "id": "bus",
+                "name": "bus",
+                "side": "bottom",
+                "t": 0.5,
+                "dir": "inout"
+              }
+            ]
+          },
+          {
+            "id": "dma",
+            "symbol": "rect",
+            "x": 680,
+            "y": 300,
+            "w": 150,
+            "h": 50,
+            "label": "DMA",
+            "ports": [
+              {
+                "id": "cpu",
+                "name": "CPU",
+                "side": "top",
+                "t": 0.5,
+                "dir": "inout"
+              },
+              {
+                "id": "bus",
+                "name": "bus",
+                "side": "bottom",
+                "t": 0.5,
+                "dir": "inout"
+              }
+            ]
+          },
+          {
+            "id": "flash",
+            "symbol": "memory",
+            "x": 880,
+            "y": 180,
+            "w": 120,
+            "h": 60,
+            "label": "Flash",
+            "sublabel": "512 KB",
+            "ports": [
+              {
+                "id": "bus",
+                "name": "bus",
+                "side": "left",
+                "t": 0.5,
+                "dir": "inout"
+              }
+            ]
+          },
+          {
+            "id": "sram",
+            "symbol": "memory",
+            "x": 880,
+            "y": 270,
+            "w": 120,
+            "h": 60,
+            "label": "SRAM",
+            "sublabel": "128 KB",
+            "ports": [
+              {
+                "id": "bus",
+                "name": "bus",
+                "side": "left",
+                "t": 0.5,
+                "dir": "inout"
+              }
+            ]
+          },
+          {
+            "id": "matrix",
+            "symbol": "busbar",
+            "x": 612,
+            "y": 400,
+            "w": 448,
+            "h": 34,
+            "label": "AHB / APB Bus Matrix",
+            "ports": [
+              {
+                "id": "w",
+                "name": "W",
+                "side": "left",
+                "t": 0.5,
+                "dir": "inout"
+              },
+              {
+                "id": "dma",
+                "name": "DMA",
+                "side": "top",
+                "t": 0.31919642857142855,
+                "dir": "inout"
+              },
+              {
+                "id": "mem",
+                "name": "MEM",
+                "side": "top",
+                "t": 0.53125,
+                "dir": "inout"
+              },
+              {
+                "id": "tim",
+                "name": "TIM",
+                "side": "bottom",
+                "t": 0.19642857142857142,
+                "dir": "inout"
+              },
+              {
+                "id": "uart",
+                "name": "UART",
+                "side": "bottom",
+                "t": 0.4642857142857143,
+                "dir": "inout"
+              },
+              {
+                "id": "gpio",
+                "name": "GPIO",
+                "side": "bottom",
+                "t": 0.7098214285714286,
+                "dir": "inout"
+              },
+              {
+                "id": "dbg",
+                "name": "DBG",
+                "side": "bottom",
+                "t": 0.9107142857142857,
+                "dir": "inout"
+              }
+            ]
+          },
+          {
+            "id": "timers",
+            "symbol": "rect",
+            "x": 650,
+            "y": 480,
+            "w": 100,
+            "h": 60,
+            "label": "Timers",
+            "sublabel": "x4",
+            "ports": [
+              {
+                "id": "bus",
+                "name": "bus",
+                "side": "top",
+                "t": 0.5,
+                "dir": "inout"
+              }
+            ]
+          },
+          {
+            "id": "uart",
+            "symbol": "rect",
+            "x": 770,
+            "y": 480,
+            "w": 100,
+            "h": 60,
+            "label": "UART, SPI",
+            "sublabel": "I2C",
+            "ports": [
+              {
+                "id": "bus",
+                "name": "bus",
+                "side": "top",
+                "t": 0.5,
+                "dir": "inout"
+              },
+              {
+                "id": "tx",
+                "name": "TX",
+                "side": "bottom",
+                "t": 0.5,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "gpio",
+            "symbol": "rect",
+            "x": 890,
+            "y": 480,
+            "w": 80,
+            "h": 60,
+            "label": "GPIO",
+            "ports": [
+              {
+                "id": "bus",
+                "name": "bus",
+                "side": "top",
+                "t": 0.5,
+                "dir": "inout"
+              },
+              {
+                "id": "pa",
+                "name": "PA",
+                "side": "bottom",
+                "t": 0.5,
+                "dir": "inout"
+              }
+            ]
+          },
+          {
+            "id": "debug",
+            "symbol": "rect",
+            "x": 990,
+            "y": 480,
+            "w": 70,
+            "h": 60,
+            "label": "Debug",
+            "sublabel": "SWD",
+            "ports": [
+              {
+                "id": "bus",
+                "name": "bus",
+                "side": "top",
+                "t": 0.42857142857142855,
+                "dir": "inout"
+              },
+              {
+                "id": "io",
+                "name": "SWDIO",
+                "side": "right",
+                "t": 0.3333333333333333,
+                "dir": "inout"
+              },
+              {
+                "id": "ck",
+                "name": "SWCLK",
+                "side": "right",
+                "t": 0.7666666666666667,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "osc",
+            "symbol": "oscillator",
+            "x": 254,
+            "y": 639,
+            "w": 52,
+            "h": 52,
+            "label": "Oscillator",
+            "labelPlace": "below",
+            "ports": [
+              {
+                "id": "xin",
+                "name": "XI",
+                "side": "left",
+                "t": 0.3076923076923077,
+                "dir": "in"
+              },
+              {
+                "id": "xout",
+                "name": "XO",
+                "side": "left",
+                "t": 0.6346153846153846,
+                "dir": "out"
+              },
+              {
+                "id": "clk",
+                "name": "CLK",
+                "side": "right",
+                "t": 0.5,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "pll",
+            "symbol": "pll",
+            "x": 350,
+            "y": 640,
+            "w": 100,
+            "h": 50,
+            "label": "PLL",
+            "ports": [
+              {
+                "id": "in",
+                "name": "in",
+                "side": "left",
+                "t": 0.5,
+                "dir": "in"
+              },
+              {
+                "id": "out",
+                "name": "out",
+                "side": "right",
+                "t": 0.5,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "clkctl",
+            "symbol": "rect",
+            "x": 490,
+            "y": 640,
+            "w": 110,
+            "h": 50,
+            "label": "Clock",
+            "sublabel": "Control",
+            "ports": [
+              {
+                "id": "in",
+                "name": "in",
+                "side": "left",
+                "t": 0.5,
+                "dir": "in"
+              },
+              {
+                "id": "out",
+                "name": "out",
+                "side": "right",
+                "t": 0.5,
+                "dir": "out"
+              },
+              {
+                "id": "clk",
+                "name": "CLK",
+                "side": "top",
+                "t": 0.5,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "rstctl",
+            "symbol": "rect",
+            "x": 640,
+            "y": 640,
+            "w": 110,
+            "h": 50,
+            "label": "Reset",
+            "sublabel": "Control",
+            "ports": [
+              {
+                "id": "in",
+                "name": "in",
+                "side": "left",
+                "t": 0.5,
+                "dir": "in"
+              },
+              {
+                "id": "rst",
+                "name": "RST",
+                "side": "top",
+                "t": 0.18181818181818182,
+                "dir": "out"
+              },
+              {
+                "id": "nrst",
+                "name": "NRST",
+                "side": "bottom",
+                "t": 0.5,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "ldo",
+            "symbol": "ldo",
+            "x": 800,
+            "y": 640,
+            "w": 130,
+            "h": 50,
+            "label": "Power / LDO",
+            "sublabel": "POR, BOR",
+            "ports": [
+              {
+                "id": "vdd",
+                "name": "VDD",
+                "side": "bottom",
+                "t": 0.34615384615384615,
+                "dir": "out"
+              },
+              {
+                "id": "vss",
+                "name": "VSS",
+                "side": "bottom",
+                "t": 0.6923076923076923,
+                "dir": "out"
+              }
+            ]
+          },
+          {
+            "id": "jref",
+            "symbol": "junction",
+            "x": 535,
+            "y": 330,
+            "w": 0,
+            "h": 0,
+            "label": "",
+            "ports": [
+              {
+                "id": "c",
+                "name": "J",
+                "side": "left",
+                "t": 0.5,
+                "dir": "inout"
+              }
+            ],
+            "dot": false
+          },
+          {
+            "id": "jmem",
+            "symbol": "junction",
+            "x": 850,
+            "y": 300,
+            "w": 0,
+            "h": 0,
+            "label": "",
+            "ports": [
+              {
+                "id": "c",
+                "name": "J",
+                "side": "left",
+                "t": 0.5,
+                "dir": "inout"
+              }
+            ],
+            "dot": false
+          }
+        ],
+        "wires": [
+          {
+            "id": "w-ain0",
+            "from": {
+              "pin": "p-ain0"
+            },
+            "to": {
+              "node": "mux",
+              "port": "i0"
+            },
+            "arrow": "none"
+          },
+          {
+            "id": "w-ain1",
+            "from": {
+              "pin": "p-ain1"
+            },
+            "to": {
+              "node": "mux",
+              "port": "i1"
+            },
+            "arrow": "none"
+          },
+          {
+            "id": "w-ain2",
+            "from": {
+              "pin": "p-ain2"
+            },
+            "to": {
+              "node": "mux",
+              "port": "i2"
+            },
+            "arrow": "none"
+          },
+          {
+            "id": "w-ain3",
+            "from": {
+              "pin": "p-ain3"
+            },
+            "to": {
+              "node": "mux",
+              "port": "i3"
+            },
+            "arrow": "none"
+          },
+          {
+            "id": "w-vref",
+            "from": {
+              "pin": "p-vref"
+            },
+            "to": {
+              "node": "jref",
+              "port": "c"
+            },
+            "arrow": "forward"
+          },
+          {
+            "id": "w-xi",
+            "from": {
+              "pin": "p-xi"
+            },
+            "to": {
+              "node": "osc",
+              "port": "xin"
+            },
+            "arrow": "none"
+          },
+          {
+            "id": "w-xo",
+            "from": {
+              "pin": "p-xo"
+            },
+            "to": {
+              "node": "osc",
+              "port": "xout"
+            },
+            "arrow": "none",
+            "waypoints": [
+              {
+                "x": 225,
+                "y": 678
+              },
+              {
+                "x": 225,
+                "y": 672
+              }
+            ]
+          },
+          {
+            "id": "w-mux",
+            "from": {
+              "node": "mux",
+              "port": "y"
+            },
+            "to": {
+              "node": "pga",
+              "port": "in"
+            },
+            "arrow": "forward"
+          },
+          {
+            "id": "w-pga",
+            "from": {
+              "node": "pga",
+              "port": "out"
+            },
+            "to": {
+              "node": "adc",
+              "port": "a"
+            },
+            "arrow": "forward"
+          },
+          {
+            "id": "w-adc",
+            "from": {
+              "node": "adc",
+              "port": "d"
+            },
+            "to": {
+              "node": "jref",
+              "port": "c"
+            },
+            "arrow": "none",
+            "busWidth": 12,
+            "slashAt": {
+              "x": 535,
+              "y": 300
+            }
+          },
+          {
+            "id": "w-adcbus",
+            "from": {
+              "node": "jref",
+              "port": "c"
+            },
+            "to": {
+              "node": "matrix",
+              "port": "w"
+            },
+            "arrow": "forward",
+            "waypoints": [
+              {
+                "x": 612,
+                "y": 330
+              }
+            ]
+          },
+          {
+            "id": "w-cpudma",
+            "from": {
+              "node": "cpu",
+              "port": "bus"
+            },
+            "to": {
+              "node": "dma",
+              "port": "cpu"
+            },
+            "arrow": "both"
+          },
+          {
+            "id": "w-dmabus",
+            "from": {
+              "node": "dma",
+              "port": "bus"
+            },
+            "to": {
+              "node": "matrix",
+              "port": "dma"
+            },
+            "arrow": "both"
+          },
+          {
+            "id": "w-flash",
+            "from": {
+              "node": "flash",
+              "port": "bus"
+            },
+            "to": {
+              "node": "jmem",
+              "port": "c"
+            },
+            "arrow": "none",
+            "waypoints": [
+              {
+                "x": 850,
+                "y": 210
+              }
+            ]
+          },
+          {
+            "id": "w-sram",
+            "from": {
+              "node": "sram",
+              "port": "bus"
+            },
+            "to": {
+              "node": "jmem",
+              "port": "c"
+            },
+            "arrow": "none"
+          },
+          {
+            "id": "w-membus",
+            "from": {
+              "node": "jmem",
+              "port": "c"
+            },
+            "to": {
+              "node": "matrix",
+              "port": "mem"
+            },
+            "arrow": "both",
+            "busWidth": 32,
+            "slashAt": {
+              "x": 850,
+              "y": 362
+            }
+          },
+          {
+            "id": "w-tim",
+            "from": {
+              "node": "matrix",
+              "port": "tim"
+            },
+            "to": {
+              "node": "timers",
+              "port": "bus"
+            },
+            "arrow": "both"
+          },
+          {
+            "id": "w-uartbus",
+            "from": {
+              "node": "matrix",
+              "port": "uart"
+            },
+            "to": {
+              "node": "uart",
+              "port": "bus"
+            },
+            "arrow": "both"
+          },
+          {
+            "id": "w-gpiobus",
+            "from": {
+              "node": "matrix",
+              "port": "gpio"
+            },
+            "to": {
+              "node": "gpio",
+              "port": "bus"
+            },
+            "arrow": "both"
+          },
+          {
+            "id": "w-dbgbus",
+            "from": {
+              "node": "matrix",
+              "port": "dbg"
+            },
+            "to": {
+              "node": "debug",
+              "port": "bus"
+            },
+            "arrow": "both"
+          },
+          {
+            "id": "w-osc",
+            "from": {
+              "node": "osc",
+              "port": "clk"
+            },
+            "to": {
+              "node": "pll",
+              "port": "in"
+            },
+            "arrow": "forward"
+          },
+          {
+            "id": "w-pll",
+            "from": {
+              "node": "pll",
+              "port": "out"
+            },
+            "to": {
+              "node": "clkctl",
+              "port": "in"
+            },
+            "arrow": "forward"
+          },
+          {
+            "id": "w-clkchain",
+            "from": {
+              "node": "clkctl",
+              "port": "out"
+            },
+            "to": {
+              "node": "rstctl",
+              "port": "in"
+            },
+            "arrow": "none"
+          },
+          {
+            "id": "w-clk",
+            "from": {
+              "node": "clkctl",
+              "port": "clk"
+            },
+            "to": {
+              "node": "cpu",
+              "port": "clk"
+            },
+            "arrow": "forward",
+            "label": "CLK",
+            "labelAt": {
+              "x": 360,
+              "y": 84
+            },
+            "labelAtEnd": {
+              "x": 118,
+              "y": 520
+            },
+            "waypoints": [
+              {
+                "x": 545,
+                "y": 450
+              },
+              {
+                "x": 90,
+                "y": 450
+              },
+              {
+                "x": 90,
+                "y": 96
+              },
+              {
+                "x": 660,
+                "y": 96
+              },
+              {
+                "x": 660,
+                "y": 210
+              }
+            ]
+          },
+          {
+            "id": "w-rst",
+            "from": {
+              "node": "rstctl",
+              "port": "rst"
+            },
+            "to": {
+              "node": "cpu",
+              "port": "rst"
+            },
+            "arrow": "forward",
+            "label": "RST",
+            "labelAt": {
+              "x": 1000,
+              "y": 138
+            },
+            "labelAtEnd": {
+              "x": 1148,
+              "y": 400
+            },
+            "waypoints": [
+              {
+                "x": 660,
+                "y": 620
+              },
+              {
+                "x": 1180,
+                "y": 620
+              },
+              {
+                "x": 1180,
+                "y": 150
+              },
+              {
+                "x": 865,
+                "y": 150
+              },
+              {
+                "x": 865,
+                "y": 200
+              }
+            ]
+          },
+          {
+            "id": "w-swdio",
+            "from": {
+              "node": "debug",
+              "port": "io"
+            },
+            "to": {
+              "pin": "p-swdio"
+            },
+            "arrow": "forward"
+          },
+          {
+            "id": "w-swclk",
+            "from": {
+              "node": "debug",
+              "port": "ck"
+            },
+            "to": {
+              "pin": "p-swclk"
+            },
+            "arrow": "forward"
+          },
+          {
+            "id": "w-pa",
+            "from": {
+              "node": "gpio",
+              "port": "pa"
+            },
+            "to": {
+              "pin": "p-pa"
+            },
+            "arrow": "both",
+            "busWidth": 16,
+            "slashAt": {
+              "x": 1010,
+              "y": 560
+            },
+            "waypoints": [
+              {
+                "x": 930,
+                "y": 560
+              }
+            ]
+          },
+          {
+            "id": "w-tx",
+            "from": {
+              "node": "uart",
+              "port": "tx"
+            },
+            "to": {
+              "pin": "p-tx"
+            },
+            "arrow": "forward",
+            "waypoints": [
+              {
+                "x": 820,
+                "y": 584
+              }
+            ]
+          },
+          {
+            "id": "w-vdd",
+            "from": {
+              "node": "ldo",
+              "port": "vdd"
+            },
+            "to": {
+              "pin": "p-vdd"
+            },
+            "arrow": "none"
+          },
+          {
+            "id": "w-vss",
+            "from": {
+              "node": "ldo",
+              "port": "vss"
+            },
+            "to": {
+              "pin": "p-vss"
+            },
+            "arrow": "none"
+          },
+          {
+            "id": "w-nrst",
+            "from": {
+              "node": "rstctl",
+              "port": "nrst"
+            },
+            "to": {
+              "pin": "p-nrst"
+            },
+            "arrow": "none"
+          }
+        ],
+        "pinout": true
+      }
+    },
+    {
+      "id": "fig-swd",
+      "name": "SWD timing",
+      "kind": "timing",
+      "caption": "Figure 3. SWD",
+      "size": {
+        "width": 6.5,
+        "unit": "in"
+      },
+      "display_unit": "ns",
+      "style_preset": "classic-grayscale",
+      "px_per_cycle": 80,
+      "t_min": 0,
+      "t_max": 8000,
+      "row_order": [
+        {
+          "kind": "signal",
+          "id": "sig-swclk"
+        },
+        {
+          "kind": "signal",
+          "id": "sig-swdio"
+        }
+      ],
+      "groups": [],
+      "clocks": [],
+      "signals": [
+        {
+          "id": "sig-swclk",
+          "name": "SWCLK",
+          "kind": "bit",
+          "initial_state": "0",
+          "edges": [
+            {
+              "id": "e-swclk-1",
+              "t": 2000,
+              "to_state": "1"
+            },
+            {
+              "id": "e-swclk-0",
+              "t": 4000,
+              "to_state": "0"
+            }
+          ],
+          "name_id": "nm-swclk"
+        },
+        {
+          "id": "sig-swdio",
+          "name": "SWDIO",
+          "kind": "bit",
+          "initial_state": "1",
+          "edges": [
+            {
+              "id": "e-swdio-0",
+              "t": 3000,
+              "to_state": "0"
+            },
+            {
+              "id": "e-swdio-z",
+              "t": 6000,
+              "to_state": "Z"
+            }
+          ],
+          "name_id": "nm-swdio"
+        }
+      ],
+      "rulers": [
+        {
+          "id": "ruler-swd",
+          "source": "time",
+          "mode": "time",
+          "format": "plain",
+          "visible": true,
+          "title": "Time"
+        }
+      ],
+      "breaks": [],
+      "annotations": [],
+      "notes": [],
+      "legend": {
+        "visible": false,
+        "hidden_entries": []
+      },
+      "parameters": []
+    }
+  ],
+  "names": [
+    {
+      "id": "nm-swdio",
+      "name": "SWDIO"
+    },
+    {
+      "id": "nm-swclk",
+      "name": "SWCLK"
+    },
+    {
+      "id": "nm-pa",
+      "name": "PA[15:0]"
+    },
+    {
+      "id": "nm-tx",
+      "name": "UART_TX"
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.0",
+  "id": "ddr4-write",
+  "title": "DDR4 write",
+  "time_base_fs": 500,
+  "active_diagram": "fig1",
+  "diagrams": [
+    {
+      "id": "fig1",
+      "name": "DDR4 write",
+      "kind": "timing",
+      "caption": "Figure 1. DDR4 Write Timing",
+      "size": {
+        "width": 11,
+        "unit": "in"
+      },
+      "display_unit": "ns",
+      "display_clock": "ck",
+      "style_preset": "classic-grayscale",
+      "px_per_cycle": 80,
+      "t_min": -1125,
+      "t_max": 29500,
+      "row_order": [
+        {
+          "kind": "clock",
+          "id": "ck"
+        },
+        {
+          "kind": "signal",
+          "id": "dqs"
+        },
+        {
+          "kind": "signal",
+          "id": "dq"
+        },
+        {
+          "kind": "signal",
+          "id": "dm"
+        },
+        {
+          "kind": "signal",
+          "id": "cmd"
+        }
+      ],
+      "groups": [
+        {
+          "id": "g-ck",
+          "name": "Clock domain: CK",
+          "members": [
+            "ck"
+          ]
+        },
+        {
+          "id": "g-wr",
+          "name": "Write data",
+          "members": [
+            "dqs",
+            "dq",
+            "dm"
+          ]
+        },
+        {
+          "id": "g-cmd",
+          "name": "Command/Address",
+          "members": [
+            "cmd"
+          ]
+        }
+      ],
+      "clocks": [
+        {
+          "id": "ck",
+          "name": "CK_{t}",
+          "complement_name": "CK_{c}",
+          "kind": "diff",
+          "timing_ref": "rising",
+          "data_rate": "DDR",
+          "period": 2500,
+          "duty": 0.5,
+          "phase": 0,
+          "jitter": 0,
+          "domain": "CK",
+          "complement_style": "solid"
+        }
+      ],
+      "signals": [
+        {
+          "id": "dqs",
+          "name": "DQS_{t}",
+          "kind": "diff",
+          "timing_ref": "rising",
+          "home_clock": "ck",
+          "group": "g-wr",
+          "initial_state": "Z",
+          "edges": [
+            {
+              "id": "dqs-pre",
+              "t": 15000,
+              "to_state": "0",
+              "role": "preamble",
+              "role_length": 2500,
+              "role_level": "0"
+            },
+            {
+              "id": "dqs-r0",
+              "t": 17500,
+              "to_state": "1"
+            },
+            {
+              "id": "dqs-f0",
+              "t": 18750,
+              "to_state": "0"
+            },
+            {
+              "id": "dqs-r1",
+              "t": 20000,
+              "to_state": "1"
+            },
+            {
+              "id": "dqs-f1",
+              "t": 21250,
+              "to_state": "0"
+            },
+            {
+              "id": "dqs-r2",
+              "t": 22500,
+              "to_state": "1"
+            },
+            {
+              "id": "dqs-f2",
+              "t": 23750,
+              "to_state": "0"
+            },
+            {
+              "id": "dqs-r3",
+              "t": 25000,
+              "to_state": "1"
+            },
+            {
+              "id": "dqs-pst",
+              "t": 26250,
+              "to_state": "0",
+              "role": "postamble",
+              "role_length": 1250,
+              "role_level": "0"
+            },
+            {
+              "id": "dqs-z",
+              "t": 27500,
+              "to_state": "Z"
+            }
+          ],
+          "complement_name": "DQS_{c}",
+          "complement_style": "dashed"
+        },
+        {
+          "id": "dq",
+          "name": "DQ",
+          "kind": "bus",
+          "width": 8,
+          "bit_range": {
+            "msb": 7,
+            "lsb": 0,
+            "declared": "7:0"
+          },
+          "timing_ref": "rising",
+          "home_clock": "ck",
+          "group": "g-wr",
+          "value_format": "text",
+          "initial_state": "Z",
+          "edges": [
+            {
+              "id": "dq0",
+              "t": 16875,
+              "to": {
+                "radix": "text",
+                "raw": "D0"
+              }
+            },
+            {
+              "id": "dq1",
+              "t": 18125,
+              "to": {
+                "radix": "text",
+                "raw": "D1"
+              }
+            },
+            {
+              "id": "dq2",
+              "t": 19375,
+              "to": {
+                "radix": "text",
+                "raw": "D2"
+              }
+            },
+            {
+              "id": "dq3",
+              "t": 20625,
+              "to": {
+                "radix": "text",
+                "raw": "D3"
+              }
+            },
+            {
+              "id": "dq4",
+              "t": 21875,
+              "to": {
+                "radix": "text",
+                "raw": "D4"
+              }
+            },
+            {
+              "id": "dq5",
+              "t": 23125,
+              "to": {
+                "radix": "text",
+                "raw": "D5"
+              }
+            },
+            {
+              "id": "dq6",
+              "t": 24375,
+              "to": {
+                "radix": "text",
+                "raw": "D6"
+              }
+            },
+            {
+              "id": "dq7",
+              "t": 25625,
+              "to": {
+                "radix": "text",
+                "raw": "D7"
+              }
+            },
+            {
+              "id": "dqz",
+              "t": 26875,
+              "to_state": "Z"
+            }
+          ]
+        },
+        {
+          "id": "dm",
+          "name": "DM_{n}",
+          "kind": "bit",
+          "timing_ref": "rising",
+          "home_clock": "ck",
+          "group": "g-wr",
+          "initial_state": "0",
+          "edges": [
+            {
+              "id": "dm-h",
+              "t": 7500,
+              "to_state": "1"
+            }
+          ]
+        },
+        {
+          "id": "cmd",
+          "name": "COMMAND",
+          "kind": "bus",
+          "width": 8,
+          "timing_ref": "rising",
+          "home_clock": "ck",
+          "group": "g-cmd",
+          "value_format": "text",
+          "initial_state": "DC",
+          "edges": [
+            {
+              "id": "cmd-w",
+              "t": 0,
+              "to": {
+                "radix": "text",
+                "raw": "WRITE"
+              }
+            },
+            {
+              "id": "cmd-d1",
+              "t": 2500,
+              "to": {
+                "radix": "text",
+                "raw": "DES"
+              }
+            },
+            {
+              "id": "cmd-x1",
+              "t": 5000,
+              "to_state": "DC"
+            },
+            {
+              "id": "cmd-d2",
+              "t": 7500,
+              "to": {
+                "radix": "text",
+                "raw": "DES"
+              }
+            },
+            {
+              "id": "cmd-x2",
+              "t": 10000,
+              "to_state": "DC"
+            }
+          ]
+        }
+      ],
+      "rulers": [
+        {
+          "id": "ruler-ck",
+          "source": "ck",
+          "mode": "cycles",
+          "format": "custom",
+          "start_index": 0,
+          "step": 1,
+          "label_position": "rising",
+          "show_half_ticks": true,
+          "visible": true,
+          "title": "CK cycle",
+          "custom_labels": {
+            "0": "T0",
+            "1": "T1",
+            "2": "T2",
+            "3": "T3",
+            "4": "T4",
+            "7": "Td0",
+            "8": "Td1",
+            "9": "Td2",
+            "10": "Td3",
+            "11": "Te0"
+          }
+        }
+      ],
+      "breaks": [
+        {
+          "id": "b1",
+          "t_start": 11250,
+          "t_end": 16250,
+          "mark_style": "zigzag",
+          "gap_width": 44,
+          "show_on_ruler": true
+        }
+      ],
+      "annotations": [
+        {
+          "id": "a-tck",
+          "kind": "arrow",
+          "type": "period",
+          "anchors": [
+            {
+              "target": "clock_edge",
+              "id": "ck",
+              "t": 2500,
+              "cycle": 1,
+              "edge": "rising",
+              "ref_level": "diff_cross"
+            },
+            {
+              "target": "clock_edge",
+              "id": "ck",
+              "t": 5000,
+              "cycle": 2,
+              "edge": "rising",
+              "ref_level": "diff_cross"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tck"
+          },
+          "dy": 2,
+          "row": "ck",
+          "align": "above"
+        },
+        {
+          "id": "a-wl",
+          "kind": "arrow",
+          "type": "wl",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "cmd-w",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "dqs-r0",
+              "ref_level": "diff_cross"
+            }
+          ],
+          "label": {
+            "param_ref": "p-wl"
+          },
+          "dy": 4,
+          "row": "cmd",
+          "align": "below"
+        },
+        {
+          "id": "a-tdqss",
+          "kind": "arrow",
+          "type": "tdqss",
+          "anchors": [
+            {
+              "target": "clock_edge",
+              "id": "ck",
+              "t": 17500,
+              "cycle": 7,
+              "edge": "rising",
+              "ref_level": "diff_cross"
+            },
+            {
+              "target": "edge",
+              "id": "dqs-r0",
+              "ref_level": "diff_cross"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tdqss"
+          },
+          "dy": 6,
+          "row": "dqs",
+          "align": "above",
+          "window": {
+            "earliest": 16875,
+            "latest": 18125,
+            "end": "both",
+            "display": "hatched"
+          }
+        },
+        {
+          "id": "a-tds",
+          "kind": "arrow",
+          "type": "setup",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "dq2",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "dqs-r1",
+              "ref_level": "diff_cross"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tds"
+          },
+          "dy": 4,
+          "row": "dq",
+          "align": "above"
+        },
+        {
+          "id": "a-tdh",
+          "kind": "arrow",
+          "type": "hold",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "dqs-r1",
+              "ref_level": "diff_cross"
+            },
+            {
+              "target": "edge",
+              "id": "dq3",
+              "ref_level": "50%"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tdh"
+          },
+          "dy": 4,
+          "row": "dq",
+          "align": "above"
+        },
+        {
+          "id": "bl8",
+          "kind": "text",
+          "flow": "after-legend",
+          "text": "BL8 write: each DQS edge is centered in its DQ beat"
+        }
+      ],
+      "notes": [
+        {
+          "id": "n1",
+          "text": "Write burst: DQ is center-aligned to DQS; DQS preamble is 1 tCK low before the first rising edge."
+        },
+        {
+          "id": "n2",
+          "text": "tDS and tDH are the write data setup and hold times relative to the DQS edge."
+        },
+        {
+          "id": "n3",
+          "text": "The time break hides 4.5 to 6.5 tCK (2 cycles of write latency). The cycle count continues across it (T4 to Td0)."
+        },
+        {
+          "id": "n4",
+          "text": "WL = AL + CWL runs from the WRITE command to the first DQS rising edge; tDQSS is the DQS-to-CK offset at Td0."
+        }
+      ],
+      "legend": {
+        "visible": true,
+        "hidden_entries": []
+      },
+      "parameters": [
+        {
+          "id": "p-tck",
+          "symbol": "t_{CK}",
+          "description": "Clock period",
+          "conditions": "",
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "ns",
+          "notes": ""
+        },
+        {
+          "id": "p-tds",
+          "symbol": "t_{DS}",
+          "description": "Data setup to DQS edge",
+          "conditions": "write",
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "ps",
+          "notes": ""
+        },
+        {
+          "id": "p-tdh",
+          "symbol": "t_{DH}",
+          "description": "Data hold from DQS edge",
+          "conditions": "write",
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "ps",
+          "notes": ""
+        },
+        {
+          "id": "p-wl",
+          "symbol": "WL",
+          "description": "Write latency (AL + CWL)",
+          "conditions": "write",
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "tCK",
+          "notes": "spans break"
+        },
+        {
+          "id": "p-tdqss",
+          "symbol": "t_{DQSS}",
+          "description": "DQS rising edge to CK edge",
+          "conditions": "",
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "tCK",
+          "notes": ""
+        },
+        {
+          "id": "p-wpre",
+          "symbol": "t_{WPRE}",
+          "description": "DQS write preamble",
+          "conditions": "",
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "tCK",
+          "notes": ""
+        },
+        {
+          "id": "p-wpst",
+          "symbol": "t_{WPST}",
+          "description": "DQS write postamble",
+          "conditions": "",
+          "min": null,
+          "typ": null,
+          "max": null,
+          "unit": "tCK",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

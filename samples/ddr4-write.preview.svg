@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="989.42" height="1104" viewBox="0 0 989.42 1104" font-family="Liberation Sans, Noto Sans, sans-serif" data-wave-start="105.42" data-gutter-right="89.42">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+    .wave{fill:none;stroke:#000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round}
+    .wave.dash{stroke-dasharray:5 3.2}
+    .guide{fill:none;stroke:#000;stroke-width:0.75}
+    .cguide{fill:none;stroke:#000;stroke-width:0.5;stroke-dasharray:2 3}
+    .arrow{fill:none;stroke:#000;stroke-width:0.7}
+    .break{fill:none;stroke:#000;stroke-width:0.8}
+    .hatch{fill:none;stroke:#000;stroke-width:0.65}
+    .tick{stroke:#000;stroke-width:0.75}
+    .band{fill:#000;opacity:0.12}
+    .win{fill:none;stroke:#000;stroke-width:0.6}
+    .frame{fill:none;stroke:#000;stroke-width:0.6}
+    
+  </style>
+<text x="77.42" y="28" font-size="13" text-anchor="end">CK cycle</text>
+<line class="tick" x1="141.42" y1="30" x2="141.42" y2="40"/>
+<line class="tick" x1="181.42" y1="34" x2="181.42" y2="40"/>
+<line class="tick" x1="221.42" y1="30" x2="221.42" y2="40"/>
+<line class="tick" x1="261.42" y1="34" x2="261.42" y2="40"/>
+<line class="tick" x1="301.42" y1="30" x2="301.42" y2="40"/>
+<line class="tick" x1="341.42" y1="34" x2="341.42" y2="40"/>
+<line class="tick" x1="381.42" y1="30" x2="381.42" y2="40"/>
+<line class="tick" x1="421.42" y1="34" x2="421.42" y2="40"/>
+<line class="tick" x1="461.42" y1="30" x2="461.42" y2="40"/>
+<line class="tick" x1="501.42" y1="34" x2="501.42" y2="40"/>
+<line class="tick" x1="585.42" y1="30" x2="585.42" y2="40"/>
+<line class="tick" x1="625.42" y1="34" x2="625.42" y2="40"/>
+<line class="tick" x1="665.42" y1="30" x2="665.42" y2="40"/>
+<line class="tick" x1="705.42" y1="34" x2="705.42" y2="40"/>
+<line class="tick" x1="745.42" y1="30" x2="745.42" y2="40"/>
+<line class="tick" x1="785.42" y1="34" x2="785.42" y2="40"/>
+<line class="tick" x1="825.42" y1="30" x2="825.42" y2="40"/>
+<line class="tick" x1="865.42" y1="34" x2="865.42" y2="40"/>
+<line class="tick" x1="905.42" y1="30" x2="905.42" y2="40"/>
+<line class="tick" x1="945.42" y1="34" x2="945.42" y2="40"/>
+<text x="141.42" y="24" font-size="13" text-anchor="middle">T0</text>
+<text x="221.42" y="24" font-size="13" text-anchor="middle">T1</text>
+<text x="301.42" y="24" font-size="13" text-anchor="middle">T2</text>
+<text x="381.42" y="24" font-size="13" text-anchor="middle">T3</text>
+<text x="461.42" y="24" font-size="13" text-anchor="middle">T4</text>
+<text x="585.42" y="24" font-size="13" text-anchor="middle">Td0</text>
+<text x="665.42" y="24" font-size="13" text-anchor="middle">Td1</text>
+<text x="745.42" y="24" font-size="13" text-anchor="middle">Td2</text>
+<text x="825.42" y="24" font-size="13" text-anchor="middle">Td3</text>
+<text x="905.42" y="24" font-size="13" text-anchor="middle">Te0</text>
+<line class="tick" x1="105.42" y1="40" x2="977.42" y2="40"/>
+<g><text x="77.42" y="111" font-size="13" text-anchor="end">CK<tspan font-size="11.05" dy="2.86">t</tspan><tspan dy="-2.86">&#8203;</tspan></text><path class="wave" d="M 105.42 118 L 139.42 118 L 143.42 96 L 179.42 96 L 183.42 118 L 219.42 118 L 223.42 96 L 259.42 96 L 263.42 118 L 299.42 118 L 303.42 96 L 339.42 96 L 343.42 118 L 379.42 118 L 383.42 96 L 419.42 96 L 423.42 118 L 459.42 118 L 463.42 96 L 497.42 96 L 501.42 118"/><path class="wave" d="M 545.42 118 L 583.42 118 L 587.42 96 L 623.42 96 L 627.42 118 L 663.42 118 L 667.42 96 L 703.42 96 L 707.42 118 L 743.42 118 L 747.42 96 L 783.42 96 L 787.42 118 L 823.42 118 L 827.42 96 L 863.42 96 L 867.42 118 L 903.42 118 L 907.42 96 L 943.42 96 L 947.42 118 L 969.42 118"/></g>
+<g><text x="77.42" y="195" font-size="13" text-anchor="end">CK<tspan font-size="11.05" dy="2.86">c</tspan><tspan dy="-2.86">&#8203;</tspan></text><path class="wave" d="M 105.42 180 L 139.42 180 L 143.42 202 L 179.42 202 L 183.42 180 L 219.42 180 L 223.42 202 L 259.42 202 L 263.42 180 L 299.42 180 L 303.42 202 L 339.42 202 L 343.42 180 L 379.42 180 L 383.42 202 L 419.42 202 L 423.42 180 L 459.42 180 L 463.42 202 L 497.42 202 L 501.42 180"/><path class="wave" d="M 545.42 180 L 583.42 180 L 587.42 202 L 623.42 202 L 627.42 180 L 663.42 180 L 667.42 202 L 703.42 202 L 707.42 180 L 743.42 180 L 747.42 202 L 783.42 202 L 787.42 180 L 823.42 180 L 827.42 202 L 863.42 202 L 867.42 180 L 903.42 180 L 907.42 202 L 943.42 202 L 947.42 180 L 969.42 180"/></g>
+<g><text x="77.42" y="279" font-size="13" text-anchor="end">DQS<tspan font-size="11.05" dy="2.86">t</tspan><tspan dy="-2.86">&#8203;</tspan></text><path class="wave" d="M 105.42 275 L 501.42 275"/><path class="wave" d="M 545.42 286 L 582.42 286 L 588.42 264 L 622.42 264 L 628.42 286 L 662.42 286 L 668.42 264 L 702.42 264 L 708.42 286 L 742.42 286 L 748.42 264 L 782.42 264 L 788.42 286 L 822.42 286 L 828.42 264 L 862.42 264 L 868.42 286 L 902.42 286 L 908.42 275 L 969.42 275"/></g>
+<g><text x="77.42" y="363" font-size="13" text-anchor="end">DQS<tspan font-size="11.05" dy="2.86">c</tspan><tspan dy="-2.86">&#8203;</tspan></text><path class="wave dash" d="M 105.42 359 L 501.42 359"/><path class="wave dash" d="M 545.42 348 L 582.42 348 L 588.42 370 L 622.42 370 L 628.42 348 L 662.42 348 L 668.42 370 L 702.42 370 L 708.42 348 L 742.42 348 L 748.42 370 L 782.42 370 L 788.42 348 L 822.42 348 L 828.42 370 L 862.42 370 L 868.42 348 L 902.42 348 L 908.42 359 L 969.42 359"/></g>
+<g><text x="77.42" y="472" font-size="13" text-anchor="end">DQ[7:0]</text><path class="wave" d="M 105.42 468 L 501.42 468"/><path class="wave" d="M 545.42 468 L 559.42 468"/><path class="wave" d="M 559.42 468 L 565.42 454"/><path class="wave" d="M 559.42 468 L 565.42 482"/><path class="wave" d="M 565.42 454 L 599.42 454"/><path class="wave" d="M 565.42 482 L 599.42 482"/><path class="wave" d="M 599.42 454 L 611.42 482"/><path class="wave" d="M 599.42 482 L 611.42 454"/><path class="wave" d="M 611.42 454 L 639.42 454"/><path class="wave" d="M 611.42 482 L 639.42 482"/><path class="wave" d="M 639.42 454 L 651.42 482"/><path class="wave" d="M 639.42 482 L 651.42 454"/><path class="wave" d="M 651.42 454 L 679.42 454"/><path class="wave" d="M 651.42 482 L 679.42 482"/><path class="wave" d="M 679.42 454 L 691.42 482"/><path class="wave" d="M 679.42 482 L 691.42 454"/><path class="wave" d="M 691.42 454 L 719.42 454"/><path class="wave" d="M 691.42 482 L 719.42 482"/><path class="wave" d="M 719.42 454 L 731.42 482"/><path class="wave" d="M 719.42 482 L 731.42 454"/><path class="wave" d="M 731.42 454 L 759.42 454"/><path class="wave" d="M 731.42 482 L 759.42 482"/><path class="wave" d="M 759.42 454 L 771.42 482"/><path class="wave" d="M 759.42 482 L 771.42 454"/><path class="wave" d="M 771.42 454 L 799.42 454"/><path class="wave" d="M 771.42 482 L 799.42 482"/><path class="wave" d="M 799.42 454 L 811.42 482"/><path class="wave" d="M 799.42 482 L 811.42 454"/><path class="wave" d="M 811.42 454 L 839.42 454"/><path class="wave" d="M 811.42 482 L 839.42 482"/><path class="wave" d="M 839.42 454 L 851.42 482"/><path class="wave" d="M 839.42 482 L 851.42 454"/><path class="wave" d="M 851.42 454 L 885.42 454"/><path class="wave" d="M 851.42 482 L 885.42 482"/><path class="wave" d="M 885.42 454 L 891.42 468"/><path class="wave" d="M 885.42 482 L 891.42 468"/><path class="wave" d="M 891.42 468 L 969.42 468"/><text x="582.42" y="472.16" font-size="13" text-anchor="middle">D0</text><text x="625.42" y="472.16" font-size="13" text-anchor="middle">D1</text><text x="665.42" y="472.16" font-size="13" text-anchor="middle">D2</text><text x="705.42" y="472.16" font-size="13" text-anchor="middle">D3</text><text x="745.42" y="472.16" font-size="13" text-anchor="middle">D4</text><text x="785.42" y="472.16" font-size="13" text-anchor="middle">D5</text><text x="825.42" y="472.16" font-size="13" text-anchor="middle">D6</text><text x="868.42" y="472.16" font-size="13" text-anchor="middle">D7</text></g>
+<g><text x="77.42" y="515" font-size="13" text-anchor="end">DM<tspan font-size="11.05" dy="2.86">n</tspan><tspan dy="-2.86">&#8203;</tspan></text><path class="wave" d="M 105.42 522 L 378.42 522 L 384.42 500 L 501.42 500"/><path class="wave" d="M 545.42 500 L 969.42 500"/></g>
+<g><text x="77.42" y="564" font-size="13" text-anchor="end">COMMAND</text><path class="hatch" d="M 105.42 551.94 L 111.36 546"/><path class="hatch" d="M 105.42 560.43 L 119.85 546"/><path class="hatch" d="M 105.42 568.91 L 128.33 546"/><path class="hatch" d="M 135.42 547.4 L 108.82 574"/><path class="hatch" d="M 135.42 555.88 L 117.3 574"/><path class="hatch" d="M 135.42 564.37 L 125.79 574"/><path class="hatch" d="M 135.42 572.85 L 134.27 574"/><path class="hatch" d="M 307.42 551.94 L 313.36 546"/><path class="hatch" d="M 307.42 560.43 L 321.85 546"/><path class="hatch" d="M 307.42 568.91 L 330.33 546"/><path class="hatch" d="M 338.82 546 L 310.82 574"/><path class="hatch" d="M 347.3 546 L 319.3 574"/><path class="hatch" d="M 355.79 546 L 327.79 574"/><path class="hatch" d="M 364.27 546 L 336.27 574"/><path class="hatch" d="M 372.76 546 L 344.76 574"/><path class="hatch" d="M 375.42 551.82 L 353.24 574"/><path class="hatch" d="M 375.42 560.31 L 361.73 574"/><path class="hatch" d="M 375.42 568.79 L 370.21 574"/><path class="hatch" d="M 467.42 551.94 L 473.36 546"/><path class="hatch" d="M 467.42 560.43 L 481.85 546"/><path class="hatch" d="M 467.42 568.91 L 490.33 546"/><path class="hatch" d="M 498.82 546 L 470.82 574"/><path class="hatch" d="M 501.42 551.88 L 479.3 574"/><path class="hatch" d="M 501.42 560.37 L 487.79 574"/><path class="hatch" d="M 501.42 568.85 L 496.27 574"/><path class="hatch" d="M 545.42 551.94 L 551.36 546"/><path class="hatch" d="M 545.42 560.43 L 559.85 546"/><path class="hatch" d="M 545.42 568.91 L 568.33 546"/><path class="hatch" d="M 576.82 546 L 548.82 574"/><path class="hatch" d="M 585.3 546 L 557.3 574"/><path class="hatch" d="M 593.79 546 L 565.79 574"/><path class="hatch" d="M 602.27 546 L 574.27 574"/><path class="hatch" d="M 610.76 546 L 582.76 574"/><path class="hatch" d="M 619.24 546 L 591.24 574"/><path class="hatch" d="M 627.73 546 L 599.73 574"/><path class="hatch" d="M 636.21 546 L 608.21 574"/><path class="hatch" d="M 644.7 546 L 616.7 574"/><path class="hatch" d="M 653.18 546 L 625.18 574"/><path class="hatch" d="M 661.67 546 L 633.67 574"/><path class="hatch" d="M 670.16 546 L 642.16 574"/><path class="hatch" d="M 678.64 546 L 650.64 574"/><path class="hatch" d="M 687.13 546 L 659.13 574"/><path class="hatch" d="M 695.61 546 L 667.61 574"/><path class="hatch" d="M 704.1 546 L 676.1 574"/><path class="hatch" d="M 712.58 546 L 684.58 574"/><path class="hatch" d="M 721.07 546 L 693.07 574"/><path class="hatch" d="M 729.55 546 L 701.55 574"/><path class="hatch" d="M 738.04 546 L 710.04 574"/><path class="hatch" d="M 746.52 546 L 718.52 574"/><path class="hatch" d="M 755.01 546 L 727.01 574"/><path class="hatch" d="M 763.49 546 L 735.49 574"/><path class="hatch" d="M 771.98 546 L 743.98 574"/><path class="hatch" d="M 780.46 546 L 752.46 574"/><path class="hatch" d="M 788.95 546 L 760.95 574"/><path class="hatch" d="M 797.43 546 L 769.43 574"/><path class="hatch" d="M 805.92 546 L 777.92 574"/><path class="hatch" d="M 814.4 546 L 786.4 574"/><path class="hatch" d="M 822.89 546 L 794.89 574"/><path class="hatch" d="M 831.38 546 L 803.38 574"/><path class="hatch" d="M 839.86 546 L 811.86 574"/><path class="hatch" d="M 848.35 546 L 820.35 574"/><path class="hatch" d="M 856.83 546 L 828.83 574"/><path class="hatch" d="M 865.32 546 L 837.32 574"/><path class="hatch" d="M 873.8 546 L 845.8 574"/><path class="hatch" d="M 882.29 546 L 854.29 574"/><path class="hatch" d="M 890.77 546 L 862.77 574"/><path class="hatch" d="M 899.26 546 L 871.26 574"/><path class="hatch" d="M 907.74 546 L 879.74 574"/><path class="hatch" d="M 916.23 546 L 888.23 574"/><path class="hatch" d="M 924.71 546 L 896.71 574"/><path class="hatch" d="M 933.2 546 L 905.2 574"/><path class="hatch" d="M 941.68 546 L 913.68 574"/><path class="hatch" d="M 950.17 546 L 922.17 574"/><path class="hatch" d="M 958.65 546 L 930.65 574"/><path class="hatch" d="M 967.14 546 L 939.14 574"/><path class="hatch" d="M 969.42 552.21 L 947.63 574"/><path class="hatch" d="M 969.42 560.69 L 956.11 574"/><path class="hatch" d="M 969.42 569.18 L 964.6 574"/><path class="wave" d="M 105.42 546 L 135.42 546"/><path class="wave" d="M 105.42 574 L 135.42 574"/><path class="wave" d="M 135.42 546 L 147.42 574"/><path class="wave" d="M 135.42 574 L 147.42 546"/><path class="wave" d="M 147.42 546 L 215.42 546"/><path class="wave" d="M 147.42 574 L 215.42 574"/><path class="wave" d="M 215.42 546 L 227.42 574"/><path class="wave" d="M 215.42 574 L 227.42 546"/><path class="wave" d="M 227.42 546 L 295.42 546"/><path class="wave" d="M 227.42 574 L 295.42 574"/><path class="wave" d="M 295.42 546 L 307.42 574"/><path class="wave" d="M 295.42 574 L 307.42 546"/><path class="wave" d="M 307.42 546 L 375.42 546"/><path class="wave" d="M 307.42 574 L 375.42 574"/><path class="wave" d="M 375.42 546 L 387.42 574"/><path class="wave" d="M 375.42 574 L 387.42 546"/><path class="wave" d="M 387.42 546 L 455.42 546"/><path class="wave" d="M 387.42 574 L 455.42 574"/><path class="wave" d="M 455.42 546 L 467.42 574"/><path class="wave" d="M 455.42 574 L 467.42 546"/><path class="wave" d="M 467.42 546 L 501.42 546"/><path class="wave" d="M 467.42 574 L 501.42 574"/><path class="wave" d="M 545.42 546 L 969.42 546"/><path class="wave" d="M 545.42 574 L 969.42 574"/><text x="181.42" y="564.16" font-size="13" text-anchor="middle">WRITE</text><text x="261.42" y="564.16" font-size="13" text-anchor="middle">DES</text><text x="421.42" y="564.16" font-size="13" text-anchor="middle">DES</text></g>
+<g class="break"><path d="M 509.42 18 L 516.42 26 L 502.42 34 L 516.42 42 L 502.42 50 L 516.42 58 L 502.42 66 L 516.42 74 L 502.42 82 L 516.42 90 L 502.42 98 L 516.42 106 L 502.42 114 L 516.42 122 L 502.42 130 L 516.42 138 L 502.42 146 L 516.42 154 L 502.42 162 L 516.42 170 L 502.42 178 L 516.42 186 L 502.42 194 L 516.42 202 L 502.42 210 L 516.42 218 L 502.42 226 L 516.42 234 L 502.42 242 L 516.42 250 L 502.42 258 L 516.42 266 L 502.42 274 L 516.42 282 L 502.42 290 L 516.42 298 L 502.42 306 L 516.42 314 L 502.42 322 L 516.42 330 L 502.42 338 L 516.42 346 L 502.42 354 L 516.42 362 L 502.42 370 L 516.42 378 L 502.42 386 L 516.42 394 L 502.42 402 L 516.42 410 L 502.42 418 L 516.42 426 L 502.42 434 L 516.42 442 L 502.42 450 L 516.42 458 L 502.42 466 L 516.42 474 L 502.42 482 L 516.42 490 L 502.42 498 L 516.42 506 L 502.42 514 L 516.42 522 L 502.42 530 L 516.42 538 L 502.42 546 L 516.42 554 L 502.42 562 L 516.42 570 L 502.42 578 L 516.42 584"/><path d="M 537.42 18 L 544.42 26 L 530.42 34 L 544.42 42 L 530.42 50 L 544.42 58 L 530.42 66 L 544.42 74 L 530.42 82 L 544.42 90 L 530.42 98 L 544.42 106 L 530.42 114 L 544.42 122 L 530.42 130 L 544.42 138 L 530.42 146 L 544.42 154 L 530.42 162 L 544.42 170 L 530.42 178 L 544.42 186 L 530.42 194 L 544.42 202 L 530.42 210 L 544.42 218 L 530.42 226 L 544.42 234 L 530.42 242 L 544.42 250 L 530.42 258 L 544.42 266 L 530.42 274 L 544.42 282 L 530.42 290 L 544.42 298 L 530.42 306 L 544.42 314 L 530.42 322 L 544.42 330 L 530.42 338 L 544.42 346 L 530.42 354 L 544.42 362 L 530.42 370 L 544.42 378 L 530.42 386 L 544.42 394 L 530.42 402 L 544.42 410 L 530.42 418 L 544.42 426 L 530.42 434 L 544.42 442 L 530.42 450 L 544.42 458 L 530.42 466 L 544.42 474 L 530.42 482 L 544.42 490 L 530.42 498 L 544.42 506 L 530.42 514 L 544.42 522 L 530.42 530 L 544.42 538 L 530.42 546 L 544.42 554 L 530.42 562 L 544.42 570 L 530.42 578 L 544.42 584"/></g>
+<g><line class="guide" x1="221.42" y1="62" x2="221.42" y2="107"/><line class="guide" x1="301.42" y1="62" x2="301.42" y2="107"/><line class="arrow" x1="221.42" y1="62" x2="301.42" y2="62"/><line class="arrow" x1="221.42" y1="56" x2="221.42" y2="68"/><line class="arrow" x1="301.42" y1="56" x2="301.42" y2="68"/><polygon points="221.42,62 228.42,59.5 228.42,64.5" fill="#000"/><polygon points="301.42,62 294.42,59.5 294.42,64.5" fill="#000"/><text x="261.42" y="58" font-size="14" text-anchor="middle" font-style="italic">t<tspan font-size="11.9" dy="3.08">CK</tspan><tspan dy="-3.08">&#8203;</tspan></text></g>
+<g><line class="guide" x1="141.42" y1="604" x2="141.42" y2="560"/><line class="guide" x1="585.42" y1="604" x2="585.42" y2="275"/><line class="arrow" x1="141.42" y1="604" x2="585.42" y2="604"/><line class="arrow" x1="141.42" y1="598" x2="141.42" y2="610"/><line class="arrow" x1="585.42" y1="598" x2="585.42" y2="610"/><polygon points="141.42,604 148.42,601.5 148.42,606.5" fill="#000"/><polygon points="585.42,604 578.42,601.5 578.42,606.5" fill="#000"/><text x="363.42" y="600" font-size="14" text-anchor="middle" font-style="italic">WL</text></g>
+<g><line class="guide" x1="585.42" y1="234" x2="585.42" y2="107"/><path class="hatch" d="M 565.42 235.97 L 572.39 229"/><path class="hatch" d="M 580.88 229 L 570.88 239"/><path class="hatch" d="M 589.36 229 L 579.36 239"/><path class="hatch" d="M 597.85 229 L 587.85 239"/><path class="hatch" d="M 605.42 229.91 L 596.33 239"/><path class="hatch" d="M 605.42 238.4 L 604.82 239"/><rect class="win" x="565.42" y="229" width="40" height="10"/><line class="arrow" x1="565.42" y1="234" x2="605.42" y2="234"/><line class="arrow" x1="585.42" y1="228" x2="585.42" y2="240"/><line class="arrow" x1="585.42" y1="228" x2="585.42" y2="240"/><polygon points="565.42,234 572.42,231.5 572.42,236.5" fill="#000"/><polygon points="605.42,234 598.42,231.5 598.42,236.5" fill="#000"/><text x="630.67" y="230" font-size="14" text-anchor="middle" font-style="italic">t<tspan font-size="11.9" dy="3.08">DQSS</tspan><tspan dy="-3.08">&#8203;</tspan></text></g>
+<g><line class="guide" x1="645.42" y1="422" x2="645.42" y2="468"/><line class="guide" x1="665.42" y1="422" x2="665.42" y2="275"/><line class="arrow" x1="645.42" y1="422" x2="665.42" y2="422"/><line class="arrow" x1="645.42" y1="416" x2="645.42" y2="428"/><line class="arrow" x1="665.42" y1="416" x2="665.42" y2="428"/><polygon points="645.42,422 638.42,419.5 638.42,424.5" fill="#000"/><polygon points="665.42,422 672.42,419.5 672.42,424.5" fill="#000"/><text x="639.42" y="418" font-size="14" text-anchor="end" font-style="italic">t<tspan font-size="11.9" dy="3.08">DS</tspan><tspan dy="-3.08">&#8203;</tspan></text></g>
+<g><line class="guide" x1="665.42" y1="400" x2="665.42" y2="275"/><line class="guide" x1="685.42" y1="400" x2="685.42" y2="468"/><line class="arrow" x1="665.42" y1="400" x2="685.42" y2="400"/><line class="arrow" x1="665.42" y1="394" x2="665.42" y2="406"/><line class="arrow" x1="685.42" y1="394" x2="685.42" y2="406"/><polygon points="665.42,400 658.42,397.5 658.42,402.5" fill="#000"/><polygon points="685.42,400 692.42,397.5 692.42,402.5" fill="#000"/><text x="691.42" y="396" font-size="14" text-anchor="start" font-style="italic">t<tspan font-size="11.9" dy="3.08">DH</tspan><tspan dy="-3.08">&#8203;</tspan></text></g>
+<g><text x="105.42" y="702" font-size="12" text-anchor="start">BL8 write: each DQS edge is centered in its DQ beat</text></g>
+<path class="break" d="M 22 658 L 29 666 L 15 672"/>
+<text x="38" y="670" font-size="12" text-anchor="start">Time break</text>
+<path class="hatch" d="M 126.2 662.97 L 131.17 658"/><path class="hatch" d="M 139.66 658 L 127.66 670"/><path class="hatch" d="M 142.2 663.94 L 136.14 670"/>
+<rect class="frame" x="126.2" y="658" width="16" height="12"/>
+<text x="148.2" y="670" font-size="12" text-anchor="start">Don't care</text>
+<line class="wave" x1="229.8" y1="664" x2="245.8" y2="664"/>
+<text x="251.8" y="670" font-size="12" text-anchor="start">High-Z</text>
+<line class="wave dash" x1="315.76" y1="664" x2="333.76" y2="664"/>
+<text x="339.76" y="670" font-size="12" text-anchor="start">Complementary strobe (DQSc)</text>
+<text x="16" y="724" font-size="13" font-weight="700">Notes:</text>
+<text x="16" y="740" font-size="12">1. Write burst: DQ is center-aligned to DQS; DQS preamble is 1 tCK low before the first rising edge.</text>
+<text x="16" y="757" font-size="12">2. tDS and tDH are the write data setup and hold times relative to the DQS edge.</text>
+<text x="16" y="774" font-size="12">3. The time break hides 4.5 to 6.5 tCK (2 cycles of write latency). The cycle count continues across it (T4 to</text>
+<text x="32" y="789" font-size="12">Td0).</text>
+<text x="16" y="806" font-size="12">4. WL = AL + CWL runs from the WRITE command to the first DQS rising edge; tDQSS is the DQS-to-CK offset at</text>
+<text x="32" y="821" font-size="12">Td0.</text>
+<text x="494.71" y="860" font-size="14" font-weight="700" text-anchor="middle">Figure 1. DDR4 Write Timing</text>
+<rect class="frame" x="16" y="882" width="111.33" height="22"/>
+<text x="20" y="897.4" font-size="12" font-weight="700">Symbol</text>
+<rect class="frame" x="127.33" y="882" width="267.19" height="22"/>
+<text x="131.33" y="897.4" font-size="12" font-weight="700">Parameter</text>
+<rect class="frame" x="394.51" y="882" width="133.59" height="22"/>
+<text x="398.51" y="897.4" font-size="12" font-weight="700">Conditions</text>
+<rect class="frame" x="528.11" y="882" width="77.93" height="22"/>
+<text x="532.11" y="897.4" font-size="12" font-weight="700">Min</text>
+<rect class="frame" x="606.04" y="882" width="77.93" height="22"/>
+<text x="610.04" y="897.4" font-size="12" font-weight="700">Typ</text>
+<rect class="frame" x="683.97" y="882" width="77.93" height="22"/>
+<text x="687.97" y="897.4" font-size="12" font-weight="700">Max</text>
+<rect class="frame" x="761.9" y="882" width="77.93" height="22"/>
+<text x="765.9" y="897.4" font-size="12" font-weight="700">Unit</text>
+<rect class="frame" x="839.83" y="882" width="133.59" height="22"/>
+<text x="843.83" y="897.4" font-size="12" font-weight="700">Notes</text>
+<rect class="frame" x="16" y="904" width="111.33" height="22"/>
+<text x="20" y="919.4" font-size="12" text-anchor="start" font-style="italic">t<tspan font-size="10.67" dy="2.64">CK</tspan><tspan dy="-2.64">&#8203;</tspan></text>
+<rect class="frame" x="127.33" y="904" width="267.19" height="22"/>
+<text x="131.33" y="919.4" font-size="12">Clock period</text>
+<rect class="frame" x="394.51" y="904" width="133.59" height="22"/>
+<text x="398.51" y="919.4" font-size="12"></text>
+<rect class="frame" x="528.11" y="904" width="77.93" height="22"/>
+<text x="532.11" y="919.4" font-size="12">-</text>
+<rect class="frame" x="606.04" y="904" width="77.93" height="22"/>
+<text x="610.04" y="919.4" font-size="12">-</text>
+<rect class="frame" x="683.97" y="904" width="77.93" height="22"/>
+<text x="687.97" y="919.4" font-size="12">-</text>
+<rect class="frame" x="761.9" y="904" width="77.93" height="22"/>
+<text x="765.9" y="919.4" font-size="12">ns</text>
+<rect class="frame" x="839.83" y="904" width="133.59" height="22"/>
+<text x="843.83" y="919.4" font-size="12"></text>
+<rect class="frame" x="16" y="926" width="111.33" height="22"/>
+<text x="20" y="941.4" font-size="12" text-anchor="start" font-style="italic">t<tspan font-size="10.67" dy="2.64">DS</tspan><tspan dy="-2.64">&#8203;</tspan></text>
+<rect class="frame" x="127.33" y="926" width="267.19" height="22"/>
+<text x="131.33" y="941.4" font-size="12">Data setup to DQS edge</text>
+<rect class="frame" x="394.51" y="926" width="133.59" height="22"/>
+<text x="398.51" y="941.4" font-size="12">write</text>
+<rect class="frame" x="528.11" y="926" width="77.93" height="22"/>
+<text x="532.11" y="941.4" font-size="12">-</text>
+<rect class="frame" x="606.04" y="926" width="77.93" height="22"/>
+<text x="610.04" y="941.4" font-size="12">-</text>
+<rect class="frame" x="683.97" y="926" width="77.93" height="22"/>
+<text x="687.97" y="941.4" font-size="12">-</text>
+<rect class="frame" x="761.9" y="926" width="77.93" height="22"/>
+<text x="765.9" y="941.4" font-size="12">ps</text>
+<rect class="frame" x="839.83" y="926" width="133.59" height="22"/>
+<text x="843.83" y="941.4" font-size="12"></text>
+<rect class="frame" x="16" y="948" width="111.33" height="22"/>
+<text x="20" y="963.4" font-size="12" text-anchor="start" font-style="italic">t<tspan font-size="10.67" dy="2.64">DH</tspan><tspan dy="-2.64">&#8203;</tspan></text>
+<rect class="frame" x="127.33" y="948" width="267.19" height="22"/>
+<text x="131.33" y="963.4" font-size="12">Data hold from DQS edge</text>
+<rect class="frame" x="394.51" y="948" width="133.59" height="22"/>
+<text x="398.51" y="963.4" font-size="12">write</text>
+<rect class="frame" x="528.11" y="948" width="77.93" height="22"/>
+<text x="532.11" y="963.4" font-size="12">-</text>
+<rect class="frame" x="606.04" y="948" width="77.93" height="22"/>
+<text x="610.04" y="963.4" font-size="12">-</text>
+<rect class="frame" x="683.97" y="948" width="77.93" height="22"/>
+<text x="687.97" y="963.4" font-size="12">-</text>
+<rect class="frame" x="761.9" y="948" width="77.93" height="22"/>
+<text x="765.9" y="963.4" font-size="12">ps</text>
+<rect class="frame" x="839.83" y="948" width="133.59" height="22"/>
+<text x="843.83" y="963.4" font-size="12"></text>
+<rect class="frame" x="16" y="970" width="111.33" height="22"/>
+<text x="20" y="985.4" font-size="12" text-anchor="start" font-style="italic">WL</text>
+<rect class="frame" x="127.33" y="970" width="267.19" height="22"/>
+<text x="131.33" y="985.4" font-size="12">Write latency (AL + CWL)</text>
+<rect class="frame" x="394.51" y="970" width="133.59" height="22"/>
+<text x="398.51" y="985.4" font-size="12">write</text>
+<rect class="frame" x="528.11" y="970" width="77.93" height="22"/>
+<text x="532.11" y="985.4" font-size="12">-</text>
+<rect class="frame" x="606.04" y="970" width="77.93" height="22"/>
+<text x="610.04" y="985.4" font-size="12">-</text>
+<rect class="frame" x="683.97" y="970" width="77.93" height="22"/>
+<text x="687.97" y="985.4" font-size="12">-</text>
+<rect class="frame" x="761.9" y="970" width="77.93" height="22"/>
+<text x="765.9" y="985.4" font-size="12">tCK</text>
+<rect class="frame" x="839.83" y="970" width="133.59" height="22"/>
+<text x="843.83" y="985.4" font-size="12">spans break</text>
+<rect class="frame" x="16" y="992" width="111.33" height="22"/>
+<text x="20" y="1007.4" font-size="12" text-anchor="start" font-style="italic">t<tspan font-size="10.67" dy="2.64">DQSS</tspan><tspan dy="-2.64">&#8203;</tspan></text>
+<rect class="frame" x="127.33" y="992" width="267.19" height="22"/>
+<text x="131.33" y="1007.4" font-size="12">DQS rising edge to CK edge</text>
+<rect class="frame" x="394.51" y="992" width="133.59" height="22"/>
+<text x="398.51" y="1007.4" font-size="12"></text>
+<rect class="frame" x="528.11" y="992" width="77.93" height="22"/>
+<text x="532.11" y="1007.4" font-size="12">-</text>
+<rect class="frame" x="606.04" y="992" width="77.93" height="22"/>
+<text x="610.04" y="1007.4" font-size="12">-</text>
+<rect class="frame" x="683.97" y="992" width="77.93" height="22"/>
+<text x="687.97" y="1007.4" font-size="12">-</text>
+<rect class="frame" x="761.9" y="992" width="77.93" height="22"/>
+<text x="765.9" y="1007.4" font-size="12">tCK</text>
+<rect class="frame" x="839.83" y="992" width="133.59" height="22"/>
+<text x="843.83" y="1007.4" font-size="12"></text>
+<rect class="frame" x="16" y="1014" width="111.33" height="22"/>
+<text x="20" y="1029.4" font-size="12" text-anchor="start" font-style="italic">t<tspan font-size="10.67" dy="2.64">WPRE</tspan><tspan dy="-2.64">&#8203;</tspan></text>
+<rect class="frame" x="127.33" y="1014" width="267.19" height="22"/>
+<text x="131.33" y="1029.4" font-size="12">DQS write preamble</text>
+<rect class="frame" x="394.51" y="1014" width="133.59" height="22"/>
+<text x="398.51" y="1029.4" font-size="12"></text>
+<rect class="frame" x="528.11" y="1014" width="77.93" height="22"/>
+<text x="532.11" y="1029.4" font-size="12">-</text>
+<rect class="frame" x="606.04" y="1014" width="77.93" height="22"/>
+<text x="610.04" y="1029.4" font-size="12">-</text>
+<rect class="frame" x="683.97" y="1014" width="77.93" height="22"/>
+<text x="687.97" y="1029.4" font-size="12">-</text>
+<rect class="frame" x="761.9" y="1014" width="77.93" height="22"/>
+<text x="765.9" y="1029.4" font-size="12">tCK</text>
+<rect class="frame" x="839.83" y="1014" width="133.59" height="22"/>
+<text x="843.83" y="1029.4" font-size="12"></text>
+<rect class="frame" x="16" y="1036" width="111.33" height="22"/>
+<text x="20" y="1051.4" font-size="12" text-anchor="start" font-style="italic">t<tspan font-size="10.67" dy="2.64">WPST</tspan><tspan dy="-2.64">&#8203;</tspan></text>
+<rect class="frame" x="127.33" y="1036" width="267.19" height="22"/>
+<text x="131.33" y="1051.4" font-size="12">DQS write postamble</text>
+<rect class="frame" x="394.51" y="1036" width="133.59" height="22"/>
+<text x="398.51" y="1051.4" font-size="12"></text>
+<rect class="frame" x="528.11" y="1036" width="77.93" height="22"/>
+<text x="532.11" y="1051.4" font-size="12">-</text>
+<rect class="frame" x="606.04" y="1036" width="77.93" height="22"/>
+<text x="610.04" y="1051.4" font-size="12">-</text>
+<rect class="frame" x="683.97" y="1036" width="77.93" height="22"/>
+<text x="687.97" y="1051.4" font-size="12">-</text>
+<rect class="frame" x="761.9" y="1036" width="77.93" height="22"/>
+<text x="765.9" y="1051.4" font-size="12">tCK</text>
+<rect class="frame" x="839.83" y="1036" width="133.59" height="22"/>
+<text x="843.83" y="1051.4" font-size="12"></text>
+</svg>

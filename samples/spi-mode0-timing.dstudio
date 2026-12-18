@@ -1,0 +1,437 @@
+{
+  "schema_version": "1.0",
+  "id": "proj_3",
+  "title": "SPI Mode 0 Timing Sample",
+  "time_base_fs": 1000000,
+  "active_diagram": "fig-spi-mode0",
+  "diagrams": [
+    {
+      "id": "fig-spi-mode0",
+      "name": "SPI Mode 0",
+      "kind": "timing",
+      "caption": "Figure. SPI Mode 0 (Single Transfer)",
+      "size": {
+        "width": 11,
+        "unit": "in"
+      },
+      "display_unit": "ns",
+      "display_clock": "sclk",
+      "style_preset": "classic-grayscale",
+      "px_per_cycle": 64,
+      "t_min": 0,
+      "t_max": 980,
+      "row_order": [
+        {
+          "kind": "signal",
+          "id": "cs"
+        },
+        {
+          "kind": "signal",
+          "id": "sck"
+        },
+        {
+          "kind": "signal",
+          "id": "mosi"
+        },
+        {
+          "kind": "signal",
+          "id": "miso"
+        }
+      ],
+      "groups": [],
+      "clocks": [
+        {
+          "id": "sclk",
+          "name": "SCLK",
+          "kind": "single",
+          "timing_ref": "rising",
+          "data_rate": "SDR",
+          "period": 100,
+          "duty": 0.5,
+          "phase": 80,
+          "jitter": 0,
+          "complement_style": "solid"
+        }
+      ],
+      "signals": [
+        {
+          "id": "cs",
+          "name": "CS_{n}",
+          "kind": "bit",
+          "timing_ref": "async",
+          "initial_state": "1",
+          "edges": [
+            {
+              "id": "cs-lo",
+              "t": 40,
+              "to_state": "0"
+            },
+            {
+              "id": "cs-hi",
+              "t": 930,
+              "to_state": "1"
+            }
+          ]
+        },
+        {
+          "id": "sck",
+          "name": "SCLK",
+          "kind": "bit",
+          "timing_ref": "async",
+          "initial_state": "0",
+          "edges": [
+            {
+              "id": "sck-r0",
+              "t": 80,
+              "to_state": "1"
+            },
+            {
+              "id": "sck-f0",
+              "t": 130,
+              "to_state": "0"
+            },
+            {
+              "id": "sck-r1",
+              "t": 180,
+              "to_state": "1"
+            },
+            {
+              "id": "sck-f1",
+              "t": 230,
+              "to_state": "0"
+            },
+            {
+              "id": "sck-r2",
+              "t": 280,
+              "to_state": "1"
+            },
+            {
+              "id": "sck-f2",
+              "t": 330,
+              "to_state": "0"
+            },
+            {
+              "id": "sck-r3",
+              "t": 380,
+              "to_state": "1"
+            },
+            {
+              "id": "sck-f3",
+              "t": 430,
+              "to_state": "0"
+            },
+            {
+              "id": "sck-r4",
+              "t": 480,
+              "to_state": "1"
+            },
+            {
+              "id": "sck-f4",
+              "t": 530,
+              "to_state": "0"
+            },
+            {
+              "id": "sck-r5",
+              "t": 580,
+              "to_state": "1"
+            },
+            {
+              "id": "sck-f5",
+              "t": 630,
+              "to_state": "0"
+            },
+            {
+              "id": "sck-r6",
+              "t": 680,
+              "to_state": "1"
+            },
+            {
+              "id": "sck-f6",
+              "t": 730,
+              "to_state": "0"
+            },
+            {
+              "id": "sck-r7",
+              "t": 780,
+              "to_state": "1"
+            },
+            {
+              "id": "sck-f7",
+              "t": 830,
+              "to_state": "0"
+            }
+          ]
+        },
+        {
+          "id": "mosi",
+          "name": "MOSI",
+          "kind": "bus",
+          "width": 8,
+          "timing_ref": "async",
+          "value_format": "text",
+          "initial_state": "0",
+          "edges": [
+            {
+              "id": "mosi-0",
+              "t": 40,
+              "to": {
+                "radix": "text",
+                "raw": "CMD"
+              }
+            },
+            {
+              "id": "mosi-1",
+              "t": 140,
+              "to": {
+                "radix": "text",
+                "raw": "A7"
+              }
+            },
+            {
+              "id": "mosi-2",
+              "t": 240,
+              "to": {
+                "radix": "text",
+                "raw": "A6"
+              }
+            },
+            {
+              "id": "mosi-3",
+              "t": 340,
+              "to": {
+                "radix": "text",
+                "raw": "A5"
+              }
+            },
+            {
+              "id": "mosi-4",
+              "t": 440,
+              "to": {
+                "radix": "text",
+                "raw": "A4"
+              }
+            },
+            {
+              "id": "mosi-5",
+              "t": 540,
+              "to": {
+                "radix": "text",
+                "raw": "A3"
+              }
+            },
+            {
+              "id": "mosi-6",
+              "t": 640,
+              "to": {
+                "radix": "text",
+                "raw": "A2"
+              }
+            },
+            {
+              "id": "mosi-7",
+              "t": 740,
+              "to": {
+                "radix": "text",
+                "raw": "A1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "miso",
+          "name": "MISO",
+          "kind": "bus",
+          "width": 8,
+          "timing_ref": "async",
+          "value_format": "text",
+          "initial_state": "Z",
+          "edges": [
+            {
+              "id": "miso-0",
+              "t": 110,
+              "to_state": "Z"
+            },
+            {
+              "id": "miso-1",
+              "t": 210,
+              "to_state": "Z"
+            },
+            {
+              "id": "miso-2",
+              "t": 310,
+              "to_state": "Z"
+            },
+            {
+              "id": "miso-3",
+              "t": 410,
+              "to": {
+                "radix": "text",
+                "raw": "D4"
+              }
+            },
+            {
+              "id": "miso-4",
+              "t": 510,
+              "to": {
+                "radix": "text",
+                "raw": "D3"
+              }
+            },
+            {
+              "id": "miso-5",
+              "t": 610,
+              "to": {
+                "radix": "text",
+                "raw": "D2"
+              }
+            },
+            {
+              "id": "miso-6",
+              "t": 710,
+              "to": {
+                "radix": "text",
+                "raw": "D1"
+              }
+            },
+            {
+              "id": "miso-7",
+              "t": 810,
+              "to": {
+                "radix": "text",
+                "raw": "D0"
+              }
+            }
+          ]
+        }
+      ],
+      "rulers": [
+        {
+          "id": "ruler",
+          "source": "time",
+          "mode": "time",
+          "format": "plain",
+          "start_index": 0,
+          "step": 1,
+          "label_position": "rising",
+          "show_half_ticks": false,
+          "visible": true,
+          "title": "Time"
+        }
+      ],
+      "breaks": [],
+      "annotations": [
+        {
+          "id": "a-su",
+          "kind": "arrow",
+          "type": "setup",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "mosi-0",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "sck-r0",
+              "ref_level": "50%"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tsu"
+          },
+          "row": "mosi",
+          "align": "above"
+        },
+        {
+          "id": "a-h",
+          "kind": "arrow",
+          "type": "hold",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "sck-r0",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "mosi-1",
+              "ref_level": "50%"
+            }
+          ],
+          "label": {
+            "param_ref": "p-th"
+          },
+          "row": "mosi",
+          "align": "above"
+        },
+        {
+          "id": "a-co",
+          "kind": "arrow",
+          "type": "tco",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "sck-r3",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "miso-3",
+              "ref_level": "50%"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tco"
+          },
+          "row": "miso",
+          "align": "above"
+        }
+      ],
+      "notes": [
+        {
+          "id": "n1",
+          "text": "SPI mode 0: data is launched on the falling edge and sampled on the rising edge. CS_n frames one transfer."
+        }
+      ],
+      "legend": {
+        "visible": false,
+        "hidden_entries": []
+      },
+      "parameters": [
+        {
+          "id": "p-tsu",
+          "symbol": "t_{SU}",
+          "description": "MOSI setup to SCLK",
+          "conditions": "",
+          "min": 10,
+          "typ": 15,
+          "max": null,
+          "unit": "ns",
+          "notes": ""
+        },
+        {
+          "id": "p-th",
+          "symbol": "t_{H}",
+          "description": "MOSI hold from SCLK",
+          "conditions": "",
+          "min": 5,
+          "typ": 10,
+          "max": null,
+          "unit": "ns",
+          "notes": ""
+        },
+        {
+          "id": "p-tco",
+          "symbol": "t_{CO}",
+          "description": "SCLK to MISO valid",
+          "conditions": "",
+          "min": null,
+          "typ": 25,
+          "max": 40,
+          "unit": "ns",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

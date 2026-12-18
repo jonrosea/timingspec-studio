@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "id": "powerup-pll-spi",
+  "title": "Power-up, PLL lock and SPI flash read",
+  "time_base_fs": 1000000,
+  "active_diagram": "fig-por",
+  "diagrams": [
+    {
+      "id": "fig-por",
+      "name": "Power-up and SPI",
+      "kind": "timing",
+      "caption": "Figure 3. Power-Up, PLL Lock and SPI Flash Read",
+      "size": {
+        "width": 11,
+        "unit": "in"
+      },
+      "display_unit": "ns",
+      "display_clock": "sclk",
+      "style_preset": "classic-grayscale",
+      "px_per_cycle": 64,
+      "t_min": 0,
+      "t_max": 1101180,
+      "row_order": [
+        {
+          "kind": "signal",
+          "id": "vdd"
+        },
+        {
+          "kind": "signal",
+          "id": "por"
+        },
+        {
+          "kind": "signal",
+          "id": "lock"
+        },
+        {
+          "kind": "signal",
+          "id": "cs"
+        },
+        {
+          "kind": "signal",
+          "id": "sclk-sig"
+        },
+        {
+          "kind": "signal",
+          "id": "mosi"
+        },
+        {
+          "kind": "signal",
+          "id": "miso"
+        }
+      ],
+      "groups": [
+        {
+          "id": "g-pwr",
+          "name": "Power and reset",
+          "members": [
+            "vdd",
+            "por",
+            "lock"
+          ]
+        },
+        {
+          "id": "g-spi",
+          "name": "SPI flash",
+          "members": [
+            "cs",
+            "sclk-sig",
+            "mosi",
+            "miso"
+          ]
+        }
+      ],
+      "clocks": [
+        {
+          "id": "sclk",
+          "name": "SCLK",
+          "kind": "single",
+          "timing_ref": "rising",
+          "data_rate": "SDR",
+          "period": 80,
+          "duty": 0.5,
+          "phase": 1100540,
+          "jitter": 0,
+          "domain": "SPI",
+          "complement_style": "solid"
+        }
+      ],
+      "signals": [
+        {
+          "id": "vdd",
+          "name": "VDD",
+          "kind": "bit",
+          "timing_ref": "async",
+          "group": "g-pwr",
+          "initial_state": "0",
+          "edges": [
+            {
+              "id": "vdd-rise",
+              "t": 40,
+              "to_state": "1"
+            }
+          ]
+        },
+        {
+          "id": "por",
+          "name": "POR_{n}",
+          "kind": "bit",
+          "timing_ref": "async",
+          "group": "g-pwr",
+          "initial_state": "0",
+          "edges": [
+            {
+              "id": "por-rel",
+              "t": 100200,
+              "to_state": "1"
+            }
+          ]
+        },
+        {
+          "id": "lock",
+          "name": "PLL_LOCK",
+          "kind": "bit",
+          "timing_ref": "async",
+          "group": "g-pwr",
+          "initial_state": "0",
+          "edges": [
+            {
+              "id": "lock-hi",
+              "t": 1100360,
+              "to_state": "1"
+            }
+          ]
+        },
+        {
+          "id": "cs",
+          "name": "CS_{n}",
+          "kind": "bit",
+          "timing_ref": "async",
+          "group": "g-spi",
+          "initial_state": "1",
+          "edges": [
+            {
+              "id": "cs-lo",
+              "t": 1100480,
+              "to_state": "0"
+            },
+            {
+              "id": "cs-hi",
+              "t": 1101060,
+              "to_state": "1"
+            }
+          ]
+        },
+        {
+          "id": "sclk-sig",
+          "name": "SCLK",
+          "kind": "bit",
+          "timing_ref": "rising",
+          "home_clock": "sclk",
+          "group": "g-spi",
+          "initial_state": "0",
+          "edges": [
+            {
+              "id": "sclk-r0",
+              "t": 1100540,
+              "to_state": "1"
+            },
+            {
+              "id": "sclk-f0",
+              "t": 1100580,
+              "to_state": "0"
+            },
+            {
+              "id": "sclk-r1",
+              "t": 1100620,
+              "to_state": "1"
+            },
+            {
+              "id": "sclk-f1",
+              "t": 1100660,
+              "to_state": "0"
+            },
+            {
+              "id": "sclk-r2",
+              "t": 1100700,
+              "to_state": "1"
+            },
+            {
+              "id": "sclk-f2",
+              "t": 1100740,
+              "to_state": "0"
+            },
+            {
+              "id": "sclk-r3",
+              "t": 1100780,
+              "to_state": "1"
+            },
+            {
+              "id": "sclk-f3",
+              "t": 1100820,
+              "to_state": "0"
+            },
+            {
+              "id": "sclk-r4",
+              "t": 1100860,
+              "to_state": "1"
+            },
+            {
+              "id": "sclk-f4",
+              "t": 1100900,
+              "to_state": "0"
+            },
+            {
+              "id": "sclk-r5",
+              "t": 1100940,
+              "to_state": "1"
+            },
+            {
+              "id": "sclk-f5",
+              "t": 1100980,
+              "to_state": "0"
+            }
+          ]
+        },
+        {
+          "id": "mosi",
+          "name": "MOSI",
+          "kind": "bus",
+          "width": 8,
+          "timing_ref": "rising",
+          "home_clock": "sclk",
+          "group": "g-spi",
+          "value_format": "text",
+          "initial_state": "0",
+          "edges": [
+            {
+              "id": "mosi-0",
+              "t": 1100500,
+              "to": {
+                "radix": "text",
+                "raw": "CMD"
+              }
+            },
+            {
+              "id": "mosi-1",
+              "t": 1100580,
+              "to": {
+                "radix": "text",
+                "raw": "A23"
+              }
+            },
+            {
+              "id": "mosi-2",
+              "t": 1100660,
+              "to": {
+                "radix": "text",
+                "raw": "A16"
+              }
+            },
+            {
+              "id": "mosi-3",
+              "t": 1100740,
+              "to": {
+                "radix": "text",
+                "raw": "A8"
+              }
+            },
+            {
+              "id": "mosi-4",
+              "t": 1100820,
+              "to": {
+                "radix": "text",
+                "raw": "A0"
+              }
+            },
+            {
+              "id": "mosi-5",
+              "t": 1100900,
+              "to": {
+                "radix": "text",
+                "raw": "X"
+              }
+            }
+          ]
+        },
+        {
+          "id": "miso",
+          "name": "MISO",
+          "kind": "bus",
+          "width": 8,
+          "timing_ref": "rising",
+          "home_clock": "sclk",
+          "group": "g-spi",
+          "value_format": "text",
+          "initial_state": "Z",
+          "edges": [
+            {
+              "id": "miso-0",
+              "t": 1100570,
+              "to_state": "Z"
+            },
+            {
+              "id": "miso-1",
+              "t": 1100650,
+              "to_state": "Z"
+            },
+            {
+              "id": "miso-2",
+              "t": 1100730,
+              "to_state": "Z"
+            },
+            {
+              "id": "miso-3",
+              "t": 1100810,
+              "to": {
+                "radix": "text",
+                "raw": "D1"
+              }
+            },
+            {
+              "id": "miso-4",
+              "t": 1100890,
+              "to": {
+                "radix": "text",
+                "raw": "D0"
+              }
+            },
+            {
+              "id": "miso-5",
+              "t": 1100970,
+              "to": {
+                "radix": "text",
+                "raw": "D0"
+              }
+            }
+          ]
+        }
+      ],
+      "rulers": [
+        {
+          "id": "ruler-time",
+          "source": "time",
+          "mode": "time",
+          "format": "plain",
+          "start_index": 0,
+          "step": 1,
+          "label_position": "rising",
+          "show_half_ticks": false,
+          "visible": true,
+          "title": "Time"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "b-por",
+          "t_start": 120,
+          "t_end": 100120,
+          "mark_style": "zigzag",
+          "gap_width": 48,
+          "show_on_ruler": true
+        },
+        {
+          "id": "b-lock",
+          "t_start": 100280,
+          "t_end": 1100280,
+          "mark_style": "zigzag",
+          "gap_width": 48,
+          "show_on_ruler": true
+        }
+      ],
+      "annotations": [
+        {
+          "id": "a-tpor",
+          "kind": "arrow",
+          "type": "tpd",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "vdd-rise",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "por-rel",
+              "ref_level": "50%"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tpor"
+          },
+          "dy": 4,
+          "row": "vdd",
+          "align": "above"
+        },
+        {
+          "id": "a-tlock",
+          "kind": "arrow",
+          "type": "tpd",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "por-rel",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "lock-hi",
+              "ref_level": "50%"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tlock"
+          },
+          "dy": 4,
+          "row": "por",
+          "align": "above"
+        },
+        {
+          "id": "a-tsu",
+          "kind": "arrow",
+          "type": "setup",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "mosi-0",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "sclk-r0",
+              "ref_level": "50%"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tsu"
+          },
+          "dy": 2,
+          "row": "mosi",
+          "align": "above"
+        },
+        {
+          "id": "a-th",
+          "kind": "arrow",
+          "type": "hold",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "sclk-r0",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "mosi-1",
+              "ref_level": "50%"
+            }
+          ],
+          "label": {
+            "param_ref": "p-th"
+          },
+          "dy": 2,
+          "row": "mosi",
+          "align": "below"
+        },
+        {
+          "id": "a-tco",
+          "kind": "arrow",
+          "type": "tco",
+          "anchors": [
+            {
+              "target": "edge",
+              "id": "sclk-r3",
+              "ref_level": "50%"
+            },
+            {
+              "target": "edge",
+              "id": "miso-3",
+              "ref_level": "50%"
+            }
+          ],
+          "label": {
+            "param_ref": "p-tco"
+          },
+          "dy": 2,
+          "row": "miso",
+          "align": "above"
+        }
+      ],
+      "notes": [
+        {
+          "id": "n1",
+          "text": "t_POR is the delay from VDD valid to POR_n release. The break hides 100 µs."
+        },
+        {
+          "id": "n2",
+          "text": "t_LOCK is the PLL lock time after reset release. The break hides 1 ms."
+        },
+        {
+          "id": "n3",
+          "text": "The SPI burst is a flash read: CS_n low, command and address on MOSI, data returned on MISO after t_CO."
+        }
+      ],
+      "legend": {
+        "visible": false,
+        "hidden_entries": []
+      },
+      "parameters": [
+        {
+          "id": "p-tpor",
+          "symbol": "t_{POR}",
+          "description": "Power-on reset delay",
+          "conditions": "VDD rising to POR_n high",
+          "min": 80,
+          "typ": 100,
+          "max": 150,
+          "unit": "µs",
+          "notes": ""
+        },
+        {
+          "id": "p-tlock",
+          "symbol": "t_{LOCK}",
+          "description": "PLL lock time",
+          "conditions": "after POR_n release",
+          "min": 0.8,
+          "typ": 1,
+          "max": 2,
+          "unit": "ms",
+          "notes": ""
+        },
+        {
+          "id": "p-tsu",
+          "symbol": "t_{SU}",
+          "description": "MOSI setup to SCLK",
+          "conditions": "SPI mode 0",
+          "min": 10,
+          "typ": 15,
+          "max": null,
+          "unit": "ns",
+          "notes": ""
+        },
+        {
+          "id": "p-th",
+          "symbol": "t_{H}",
+          "description": "MOSI hold from SCLK",
+          "conditions": "SPI mode 0",
+          "min": 5,
+          "typ": 10,
+          "max": null,
+          "unit": "ns",
+          "notes": ""
+        },
+        {
+          "id": "p-tco",
+          "symbol": "t_{CO}",
+          "description": "SCLK to MISO valid",
+          "conditions": "flash read",
+          "min": null,
+          "typ": 25,
+          "max": 40,
+          "unit": "ns",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
