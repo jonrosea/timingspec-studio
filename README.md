@@ -1,4 +1,4 @@
-![TimingSpec Studio: datasheet timing diagrams and chip block diagrams](og-preview.png)
+![TimingSpec Studio: datasheet timing diagrams, Timing Lab and chip block diagrams](og-preview.png)
 
 # TimingSpec Studio
 
@@ -21,6 +21,7 @@ TimingSpec Studio is an offline desktop app for Windows and Linux that helps eng
 - Clock-aligned canvas for clean, datasheet-ready timing lanes, with clocks, buses, high-Z, unknown, and don't-care states
 - VCD waveform import: pick the signals you need from an IEEE 1364 VCD file and turn them into editable timing lanes
 - Linked AC timing tables that stay tied to the timing arrows, with CSV export
+- Timing Lab: live setup, hold and delay margin checks that recompute as you edit, FAIL marking on the canvas and in the results table, and SDC constraint export
 - Export to vector SVG, vector PDF, 300 DPI PNG, and PowerPoint (PPTX)
 - Block diagram mode with functional blocks, orthogonal wire routing, package pins, and a linked pinout table
 - 100% offline on Windows and Linux: no account, no cloud, no uploads
